@@ -48,6 +48,7 @@
  .wline{stroke:#1f6fa8;stroke-width:0.25;stroke-dasharray:2 0.7}
  .wlt{fill:#1f6fa8 !important}
  .film{fill:none;stroke:#1f6fa8;stroke-width:0.45;marker-end:url(#ar)}
+ .ribf{fill:#f1f1ef;fill-opacity:.95;stroke:none}
  .hid{fill:none;stroke:#333;stroke-width:0.22;stroke-dasharray:1.4 0.8}
  .th{stroke:#1b1b1b;stroke-width:0.18}
  .ld{stroke:#1b1b1b;stroke-width:0.15}
@@ -76,19 +77,21 @@
 <polygon points="70.00,128.50 90.00,128.50 90.00,118.50 122.50,118.50 122.50,76.00 70.00,76.00" class="water" />
 <polygon points="126.95,49.50 190.00,49.50 190.00,101.00 133.25,101.00 133.25,60.00 126.95,60.00" class="water" />
 <polygon points="60.00,51.00 75.00,51.00 75.00,58.50 70.00,58.50 70.00,128.50 90.00,128.50 90.00,118.50 122.50,118.50 122.50,62.00 125.00,61.00 125.00,67.50 128.00,67.50 128.00,61.00 132.50,61.00 132.50,103.50 190.00,103.50 190.00,113.50 132.50,113.50 132.50,128.50 95.00,128.50 95.00,138.50 65.00,138.50 65.00,128.50 60.00,128.50" class="cut" />
-<polygon points="100.00,68.50 105.00,68.50 105.00,51.00 100.00,51.00" class="cut" />
+<polygon points="97.50,68.50 105.00,68.50 105.00,51.00 97.50,51.00" class="cut" />
+<polygon points="105.00,73.50 122.50,73.50 122.50,65.40 105.00,65.40" class="hid" />
+<text x="75.00" y="66.50" font-size="1.7" text-anchor="start" class="tx">ท้องคาน −0.40</text>
 <polygon points="30.00,56.00 59.50,56.00 59.50,51.00 30.00,51.00" class="cut" />
 <polygon points="59.50,56.00 60.00,56.00 60.00,51.00 59.50,51.00" class="blk" />
 <polygon points="125.00,67.50 128.00,67.50 128.00,61.00 125.00,61.00" class="grout" />
 <polygon points="125.75,61.00 125.75,66.00 127.25,66.00 127.25,61.00 127.10,61.00 127.10,65.85 125.90,65.85 125.90,61.00" class="ss" />
 <polygon points="126.06,65.60 126.94,65.60 126.94,49.50 126.06,49.50" class="glass" />
 <polygon points="30.00,51.00 72.00,51.00 72.00,48.50 30.00,48.50" class="fin" />
-<polygon points="103.00,51.00 105.00,51.00 105.00,48.50 103.00,48.50" class="fin" />
+<polygon points="100.50,51.00 105.00,51.00 105.00,48.50 100.50,48.50" class="fin" />
 <polygon points="132.50,103.50 190.00,103.50 190.00,101.00 132.50,101.00" class="fin" />
 <polygon points="132.50,101.00 133.25,101.00 133.25,61.00 132.50,61.00" class="tile" />
 <polygon points="128.00,61.00 133.25,61.00 133.25,60.25 128.00,60.25" class="tile" />
-<polygon points="72.00,48.50 103.00,48.50 103.00,49.10 100.00,49.10 100.00,52.25 75.00,52.25 75.00,49.10 72.00,49.10" class="ss" />
-<polygon points="75.25,51.75 99.75,51.75 99.75,48.50 75.25,48.50" class="fin" />
+<polygon points="72.00,48.50 100.50,48.50 100.50,49.10 97.50,49.10 97.50,52.25 75.00,52.25 75.00,49.10 72.00,49.10" class="ss" />
+<polygon points="75.25,51.75 97.25,51.75 97.25,48.50 75.25,48.50" class="fin" />
 <polygon points="105.00,67.90 105.25,67.90 105.25,65.40 105.00,65.40" class="ss" />
 <polygon points="105.00,65.65 107.50,65.65 107.50,65.40 105.00,65.40" class="ss" />
 <polygon points="122.25,67.90 122.50,67.90 122.50,65.40 122.25,65.40" class="ss" />
@@ -251,13 +254,17 @@
 <line x1="69.00" y1="45.00" x2="71.00" y2="43.00" class="tick"/>
 <line x1="75.00" y1="41.80" x2="75.00" y2="46.20" class="dm"/>
 <line x1="74.00" y1="45.00" x2="76.00" y2="43.00" class="tick"/>
-<line x1="100.00" y1="41.80" x2="100.00" y2="46.20" class="dm"/>
-<line x1="99.00" y1="45.00" x2="101.00" y2="43.00" class="tick"/>
+<line x1="97.50" y1="41.80" x2="97.50" y2="46.20" class="dm"/>
+<line x1="96.50" y1="45.00" x2="98.50" y2="43.00" class="tick"/>
 <line x1="105.00" y1="41.80" x2="105.00" y2="46.20" class="dm"/>
 <line x1="104.00" y1="45.00" x2="106.00" y2="43.00" class="tick"/>
 <text x="72.50" y="43.00" font-size="2.0" text-anchor="middle" class="dt">100</text>
-<text x="87.50" y="43.00" font-size="2.0" text-anchor="middle" class="dt">ช่องเปิด 500</text>
-<text x="102.50" y="43.00" font-size="2.0" text-anchor="middle" class="dt">100</text>
+<text x="86.25" y="43.00" font-size="2.0" text-anchor="middle" class="dt">ช่องเปิด 450</text>
+<text x="101.25" y="43.00" font-size="2.0" text-anchor="middle" class="dt">150</text>
+<circle cx="101.00" cy="63.50" r="0.45" class="dot"/>
+<line x1="101.00" y1="63.50" x2="91.00" y2="75.50" class="ld"/>
+<circle cx="91.00" cy="75.50" r="2.3" class="bub"/>
+<text x="91.00" y="76.35" font-size="2.2" text-anchor="middle" class="bt" font-weight="700">19</text>
 <line x1="128.50" y1="47.50" x2="128.50" y2="67.60" class="dm"/>
 <line x1="126.30" y1="49.50" x2="130.70" y2="49.50" class="dm"/>
 <line x1="127.50" y1="50.50" x2="129.50" y2="48.50" class="tick"/>
@@ -279,143 +286,163 @@
 <text x="30.00" y="168.00" font-size="3.6" text-anchor="start" class="tx" font-weight="700">รูปตัด S-S1  SURGE TANK + ขอบกระจกน้ำล้น</text>
 <line x1="30.00" y1="169.50" x2="150.00" y2="169.50" class="th"/>
 <text x="30.00" y="173.50" font-size="2.1" text-anchor="start" class="mut">มาตราส่วน 1:20  ·  ระดับอ้างอิง ±0.00 = ผิวลานสำเร็จรอบสระ  ·  หน่วย มม. (ระดับ ม.)</text>
-<polygon points="34.00,276.00 166.00,276.00 166.00,184.00 34.00,184.00" class="white" />
-<polygon points="138.00,194.00 166.00,194.00 166.00,237.00 138.00,237.00" class="water" />
-<polygon points="133.76,194.00 138.00,194.00 138.00,237.00 133.76,237.00" class="water" />
-<polygon points="116.00,276.00 116.00,244.00 126.00,240.00 126.00,266.00 138.00,266.00 138.00,240.00 156.00,240.00 156.00,276.00" class="cut" />
-<polygon points="156.00,276.00 166.00,276.00 166.00,240.00 156.00,240.00" class="white" />
-<polygon points="156.00,276.00 166.00,276.00 166.00,240.00 159.00,240.00 159.00,276.00" class="water" />
-<polygon points="156.00,276.00 159.00,276.00 159.00,240.00 156.00,240.00" class="tile" />
-<polygon points="138.00,240.00 159.00,240.00 159.00,237.00 138.00,237.00" class="tile" />
-<polygon points="34.00,276.00 46.00,276.00 46.00,200.00 34.00,200.00" class="cut" />
-<polygon points="34.00,200.00 46.00,200.00 46.00,190.00 34.00,190.00" class="fin" />
-<polygon points="126.00,266.00 138.00,266.00 138.00,240.00 126.00,240.00" class="grout" />
-<polygon points="129.00,240.00 129.00,260.00 135.00,260.00 135.00,240.00 134.40,240.00 134.40,259.40 129.60,259.40 129.60,240.00" class="ss" />
-<polygon points="130.00,259.40 134.00,259.40 134.00,258.40 130.00,258.40" class="blk" />
-<polygon points="130.24,258.40 133.76,258.40 133.76,194.00 130.24,194.00" class="glass" />
-<line x1="132.00" y1="257.60" x2="132.00" y2="194.80" class="ld"/>
-<polygon points="129.60,241.20 130.24,241.20 130.24,238.80 129.60,238.80" class="blk" />
-<polygon points="133.76,241.20 134.40,241.20 134.40,238.80 133.76,238.80" class="blk" />
-<polygon points="46.00,267.60 47.00,267.60 47.00,257.60 46.00,257.60" class="ss" />
-<polygon points="46.00,258.60 56.00,258.60 56.00,257.60 46.00,257.60" class="ss" />
-<polygon points="115.00,267.60 116.00,267.60 116.00,257.60 115.00,257.60" class="ss" />
-<polygon points="106.00,258.60 116.00,258.60 116.00,257.60 106.00,257.60" class="ss" />
-<polygon points="48.00,257.60 114.00,257.60 114.00,250.00 48.00,250.00" class="grating" />
-<polygon points="48.00,250.00 114.00,250.00 114.00,230.00 48.00,230.00" class="gravel" />
-<polyline points="114.00,276.00 114.00,246.00 125.40,242.40 125.40,265.40 138.60,265.40 138.60,242.00 157.00,242.00 157.00,276.00" class="mem"/>
-<polyline points="133.20,193.20 135.20,196.00 134.80,214.00 134.60,237.00 124.00,241.60 115.00,238.00 106.00,233.00" class="film"/>
-<circle cx="43.00" cy="230.00" r="1.20" class="blk"/>
-<line x1="38.00" y1="262.00" x2="52.00" y2="262.00" class="pipeh"/>
-<line x1="110.00" y1="262.00" x2="124.00" y2="262.00" class="pipeh"/>
-<line x1="138.00" y1="194.00" x2="166.00" y2="194.00" class="wline"/>
-<text x="165.00" y="193.20" font-size="1.9" text-anchor="end" class="wlt">WL −0.02</text>
-<line x1="162.00" y1="192.00" x2="162.00" y2="260.40" class="dm"/>
-<line x1="159.80" y1="194.00" x2="164.20" y2="194.00" class="dm"/>
-<line x1="161.00" y1="195.00" x2="163.00" y2="193.00" class="tick"/>
-<line x1="159.80" y1="240.00" x2="164.20" y2="240.00" class="dm"/>
-<line x1="161.00" y1="241.00" x2="163.00" y2="239.00" class="tick"/>
-<line x1="159.80" y1="258.40" x2="164.20" y2="258.40" class="dm"/>
-<line x1="161.00" y1="259.40" x2="163.00" y2="257.40" class="tick"/>
-<text x="161.00" y="217.00" font-size="2.0" text-anchor="middle" class="dt" transform="rotate(-90 161.00 217.00)">230</text>
-<text x="161.00" y="249.20" font-size="2.0" text-anchor="middle" class="dt" transform="rotate(-90 161.00 249.20)">92</text>
-<line x1="44.00" y1="187.00" x2="118.00" y2="187.00" class="dm"/>
-<line x1="46.00" y1="184.80" x2="46.00" y2="189.20" class="dm"/>
-<line x1="45.00" y1="188.00" x2="47.00" y2="186.00" class="tick"/>
-<line x1="116.00" y1="184.80" x2="116.00" y2="189.20" class="dm"/>
-<line x1="115.00" y1="188.00" x2="117.00" y2="186.00" class="tick"/>
-<text x="81.00" y="186.00" font-size="2.0" text-anchor="middle" class="dt">รางกว้าง 350</text>
-<line x1="124.00" y1="272.00" x2="140.00" y2="272.00" class="dm"/>
-<line x1="126.00" y1="269.80" x2="126.00" y2="274.20" class="dm"/>
-<line x1="125.00" y1="273.00" x2="127.00" y2="271.00" class="tick"/>
-<line x1="138.00" y1="269.80" x2="138.00" y2="274.20" class="dm"/>
-<line x1="137.00" y1="273.00" x2="139.00" y2="271.00" class="tick"/>
-<text x="132.00" y="271.00" font-size="2.0" text-anchor="middle" class="dt">60</text>
-<line x1="39.00" y1="188.00" x2="39.00" y2="196.00" class="dm"/>
-<line x1="36.80" y1="190.00" x2="41.20" y2="190.00" class="dm"/>
-<line x1="38.00" y1="191.00" x2="40.00" y2="189.00" class="tick"/>
-<line x1="36.80" y1="194.00" x2="41.20" y2="194.00" class="dm"/>
-<line x1="38.00" y1="195.00" x2="40.00" y2="193.00" class="tick"/>
-<text x="38.00" y="192.00" font-size="2.0" text-anchor="middle" class="dt" transform="rotate(-90 38.00 192.00)">20</text>
-<line x1="40.00" y1="228.00" x2="40.00" y2="259.60" class="dm"/>
-<line x1="37.80" y1="230.00" x2="42.20" y2="230.00" class="dm"/>
-<line x1="39.00" y1="231.00" x2="41.00" y2="229.00" class="tick"/>
-<line x1="37.80" y1="250.00" x2="42.20" y2="250.00" class="dm"/>
-<line x1="39.00" y1="251.00" x2="41.00" y2="249.00" class="tick"/>
-<line x1="37.80" y1="257.60" x2="42.20" y2="257.60" class="dm"/>
-<line x1="39.00" y1="258.60" x2="41.00" y2="256.60" class="tick"/>
-<text x="39.00" y="240.00" font-size="2.0" text-anchor="middle" class="dt" transform="rotate(-90 39.00 240.00)">100</text>
-<text x="39.00" y="253.80" font-size="2.0" text-anchor="middle" class="dt" transform="rotate(-90 39.00 253.80)">38</text>
-<circle cx="132.00" cy="210.00" r="0.45" class="dot"/>
-<line x1="132.00" y1="210.00" x2="144.00" y2="200.00" class="ld"/>
-<circle cx="144.00" cy="200.00" r="2.3" class="bub"/>
-<text x="144.00" y="200.85" font-size="2.2" text-anchor="middle" class="bt" font-weight="700">1</text>
-<circle cx="135.00" cy="250.00" r="0.45" class="dot"/>
-<line x1="135.00" y1="250.00" x2="153.00" y2="254.00" class="ld"/>
-<circle cx="153.00" cy="254.00" r="2.3" class="bub"/>
-<text x="153.00" y="254.85" font-size="2.2" text-anchor="middle" class="bt" font-weight="700">2</text>
-<circle cx="126.00" cy="262.00" r="0.45" class="dot"/>
-<line x1="126.00" y1="262.00" x2="112.00" y2="270.00" class="ld"/>
-<circle cx="112.00" cy="270.00" r="2.3" class="bub"/>
-<text x="112.00" y="270.85" font-size="2.2" text-anchor="middle" class="bt" font-weight="700">A3</text>
-<circle cx="132.00" cy="259.00" r="0.45" class="dot"/>
-<line x1="132.00" y1="259.00" x2="144.00" y2="271.00" class="ld"/>
-<circle cx="144.00" cy="271.00" r="2.3" class="bub"/>
-<text x="144.00" y="271.85" font-size="2.2" text-anchor="middle" class="bt" font-weight="700">A1</text>
-<circle cx="133.76" cy="240.00" r="0.45" class="dot"/>
-<line x1="133.76" y1="240.00" x2="151.76" y2="236.00" class="ld"/>
-<circle cx="151.76" cy="236.00" r="2.3" class="bub"/>
-<text x="151.76" y="236.85" font-size="2.2" text-anchor="middle" class="bt" font-weight="700">A2</text>
-<circle cx="120.00" cy="242.00" r="0.45" class="dot"/>
-<line x1="120.00" y1="242.00" x2="114.00" y2="226.00" class="ld"/>
-<circle cx="114.00" cy="226.00" r="2.3" class="bub"/>
-<text x="114.00" y="226.85" font-size="2.2" text-anchor="middle" class="bt" font-weight="700">A4</text>
-<circle cx="114.00" cy="255.00" r="0.45" class="dot"/>
-<line x1="114.00" y1="255.00" x2="104.00" y2="265.00" class="ld"/>
-<circle cx="104.00" cy="265.00" r="2.3" class="bub"/>
-<text x="104.00" y="265.85" font-size="2.2" text-anchor="middle" class="bt" font-weight="700">A5</text>
-<circle cx="66.00" cy="254.00" r="0.45" class="dot"/>
-<line x1="66.00" y1="254.00" x2="66.00" y2="268.00" class="ld"/>
-<circle cx="66.00" cy="268.00" r="2.3" class="bub"/>
-<text x="66.00" y="268.85" font-size="2.2" text-anchor="middle" class="bt" font-weight="700">3</text>
-<circle cx="76.00" cy="240.00" r="0.45" class="dot"/>
-<line x1="76.00" y1="240.00" x2="70.00" y2="220.00" class="ld"/>
-<circle cx="70.00" cy="220.00" r="2.3" class="bub"/>
-<text x="70.00" y="220.85" font-size="2.2" text-anchor="middle" class="bt" font-weight="700">4</text>
-<circle cx="114.00" cy="270.00" r="0.45" class="dot"/>
-<line x1="114.00" y1="270.00" x2="114.00" y2="278.00" class="ld"/>
-<circle cx="114.00" cy="278.00" r="2.3" class="bub"/>
-<text x="114.00" y="278.85" font-size="2.2" text-anchor="middle" class="bt" font-weight="700">7</text>
-<circle cx="157.40" cy="256.00" r="0.45" class="dot"/>
-<line x1="157.40" y1="256.00" x2="167.40" y2="262.00" class="ld"/>
-<circle cx="167.40" cy="262.00" r="2.3" class="bub"/>
-<text x="167.40" y="262.85" font-size="2.2" text-anchor="middle" class="bt" font-weight="700">15</text>
-<circle cx="40.00" cy="194.00" r="0.45" class="dot"/>
-<line x1="40.00" y1="194.00" x2="48.00" y2="180.00" class="ld"/>
-<circle cx="48.00" cy="180.00" r="2.3" class="bub"/>
-<text x="48.00" y="180.85" font-size="2.2" text-anchor="middle" class="bt" font-weight="700">17</text>
-<text x="178.00" y="190.00" font-size="3.6" text-anchor="start" class="tx" font-weight="700">รายละเอียด A  ขอบกระจก + รางกรวด</text>
-<line x1="178.00" y1="191.50" x2="300.00" y2="191.50" class="th"/>
-<text x="178.00" y="195.50" font-size="2.1" text-anchor="start" class="mut">มาตราส่วน 1:5</text>
-<text x="178.00" y="202.00" font-size="2.2" text-anchor="start" class="tx" font-weight="700">A1</text>
-<text x="186.00" y="202.00" font-size="2.1" text-anchor="start" class="tx">ยางรองกระจก (setting block) EPDM 70–80 Shore A หนา 5 มม.</text>
-<text x="186.00" y="205.00" font-size="2.1" text-anchor="start" class="tx">ยาว 100 มม. 2 จุด/แผ่น ที่ระยะ L/4</text>
-<text x="186.00" y="208.00" font-size="2.1" text-anchor="start" class="tx">ปรับระดับขอบบนด้วยเลเซอร์ ±1.5 มม.</text>
-<text x="178.00" y="212.20" font-size="2.2" text-anchor="start" class="tx" font-weight="700">A2</text>
-<text x="186.00" y="212.20" font-size="2.1" text-anchor="start" class="tx">ซิลิโคนชนิด neutral cure สำหรับงานแช่น้ำ ปิดรอยต่อ</text>
-<text x="186.00" y="215.20" font-size="2.1" text-anchor="start" class="tx">channel–กระจก ทั้งสองด้าน ขัดเรียบไม่ให้นูนเหนือ channel</text>
-<text x="178.00" y="219.40" font-size="2.2" text-anchor="start" class="tx" font-weight="700">A3</text>
-<text x="186.00" y="219.40" font-size="2.1" text-anchor="start" class="tx">ปูนนอนชริ้งค์ (non-shrink grout) อัดเต็มร่อง หลังจัดระดับ</text>
-<text x="186.00" y="222.40" font-size="2.1" text-anchor="start" class="tx">U-channel ครั้งแรก ±2 มม.</text>
-<text x="178.00" y="226.60" font-size="2.2" text-anchor="start" class="tx" font-weight="700">A4</text>
-<text x="186.00" y="226.60" font-size="2.1" text-anchor="start" class="tx">ปาดเอียงหัวผนังด้านถัง 1:2.5</text>
-<text x="186.00" y="229.60" font-size="2.1" text-anchor="start" class="tx">ให้น้ำจากผิวกระจกลงรางโดยไม่ขัง</text>
-<text x="178.00" y="233.80" font-size="2.2" text-anchor="start" class="tx" font-weight="700">A5</text>
-<text x="186.00" y="233.80" font-size="2.1" text-anchor="start" class="tx">เว้นช่อง 10 มม. ระหว่างตะแกรงกับผนัง/กระจก</text>
-<text x="186.00" y="236.80" font-size="2.1" text-anchor="start" class="tx">ห้ามตะแกรงหรือกรวดแตะกระจก</text>
-<text x="178.00" y="241.00" font-size="2.2" text-anchor="start" class="red" font-weight="700">!</text>
-<text x="186.00" y="241.00" font-size="2.1" text-anchor="start" class="tx">รอยต่อกระจก (ถ้ามี) ไม่เกิน 1 จุด กว้าง 3 มม.</text>
-<text x="186.00" y="244.00" font-size="2.1" text-anchor="start" class="tx">ยาแนวซิลิโคนใส ปาดเสมอขอบบน · เปิดน้ำทดสอบไหลล้น 24 ชม.</text>
-<text x="186.00" y="247.00" font-size="2.1" text-anchor="start" class="tx">ก่อนอัดปูนและยาแนวถาวร</text>
+<polygon points="22.00,286.00 182.00,286.00 182.00,180.00 22.00,180.00" class="white" />
+<polygon points="154.00,190.00 182.00,190.00 182.00,233.00 154.00,233.00" class="water" />
+<polygon points="149.76,190.00 154.00,190.00 154.00,233.00 149.76,233.00" class="water" />
+<polygon points="132.00,286.00 132.00,240.00 142.00,236.00 142.00,262.00 154.00,262.00 154.00,236.00 172.00,236.00 172.00,286.00" class="cut" />
+<polygon points="172.00,286.00 182.00,286.00 182.00,236.00 172.00,236.00" class="white" />
+<polygon points="172.00,286.00 182.00,286.00 182.00,236.00 175.00,236.00 175.00,286.00" class="water" />
+<polygon points="172.00,286.00 175.00,286.00 175.00,236.00 172.00,236.00" class="tile" />
+<polygon points="154.00,236.00 175.00,236.00 175.00,233.00 154.00,233.00" class="tile" />
+<polygon points="32.00,266.00 62.00,266.00 62.00,196.00 32.00,196.00" class="cut" />
+<polygon points="44.00,196.00 62.00,196.00 62.00,186.00 44.00,186.00" class="fin" />
+<polygon points="22.00,186.00 44.00,186.00 44.00,188.40 32.00,188.40 32.00,201.00 22.00,201.00 22.00,199.00 31.00,199.00 31.00,188.40 22.00,188.40" class="ss" />
+<polygon points="22.00,199.00 31.00,199.00 31.00,188.40 22.00,188.40" class="fin" />
+<polygon points="62.00,286.00 132.00,286.00 132.00,253.60 62.00,253.60" class="hid" />
+<text x="66.00" y="280.00" font-size="1.9" text-anchor="start" class="tx">คานซอย 150 @1.20 ด้านหลัง (ผิวบน −0.338)</text>
+<text x="24.00" y="246.00" font-size="1.8" text-anchor="start" class="tx">ฝาบ่อ →</text>
+<text x="36.00" y="272.00" font-size="1.9" text-anchor="start" class="tx">ท้องคาน −0.40</text>
+<text x="68.00" y="266.00" font-size="2.0" text-anchor="start" class="wlt">↓ ใต้ตะแกรงเปิดโล่งลงถัง</text>
+<line x1="30.00" y1="193.00" x2="64.00" y2="193.00" class="dm"/>
+<line x1="32.00" y1="190.80" x2="32.00" y2="195.20" class="dm"/>
+<line x1="31.00" y1="194.00" x2="33.00" y2="192.00" class="tick"/>
+<line x1="62.00" y1="190.80" x2="62.00" y2="195.20" class="dm"/>
+<line x1="61.00" y1="194.00" x2="63.00" y2="192.00" class="tick"/>
+<text x="47.00" y="192.00" font-size="2.0" text-anchor="middle" class="dt">150</text>
+<line x1="28.00" y1="194.00" x2="28.00" y2="268.00" class="dm"/>
+<line x1="25.80" y1="196.00" x2="30.20" y2="196.00" class="dm"/>
+<line x1="27.00" y1="197.00" x2="29.00" y2="195.00" class="tick"/>
+<line x1="25.80" y1="266.00" x2="30.20" y2="266.00" class="dm"/>
+<line x1="27.00" y1="267.00" x2="29.00" y2="265.00" class="tick"/>
+<text x="27.00" y="231.00" font-size="2.0" text-anchor="middle" class="dt" transform="rotate(-90 27.00 231.00)">คาน 350</text>
+<polygon points="142.00,262.00 154.00,262.00 154.00,236.00 142.00,236.00" class="grout" />
+<polygon points="145.00,236.00 145.00,256.00 151.00,256.00 151.00,236.00 150.40,236.00 150.40,255.40 145.60,255.40 145.60,236.00" class="ss" />
+<polygon points="146.00,255.40 150.00,255.40 150.00,254.40 146.00,254.40" class="blk" />
+<polygon points="146.24,254.40 149.76,254.40 149.76,190.00 146.24,190.00" class="glass" />
+<line x1="148.00" y1="253.60" x2="148.00" y2="190.80" class="ld"/>
+<polygon points="145.60,237.20 146.24,237.20 146.24,234.80 145.60,234.80" class="blk" />
+<polygon points="149.76,237.20 150.40,237.20 150.40,234.80 149.76,234.80" class="blk" />
+<polygon points="62.00,263.60 63.00,263.60 63.00,253.60 62.00,253.60" class="ss" />
+<polygon points="62.00,254.60 72.00,254.60 72.00,253.60 62.00,253.60" class="ss" />
+<polygon points="131.00,263.60 132.00,263.60 132.00,253.60 131.00,253.60" class="ss" />
+<polygon points="122.00,254.60 132.00,254.60 132.00,253.60 122.00,253.60" class="ss" />
+<polygon points="64.00,253.60 130.00,253.60 130.00,246.00 64.00,246.00" class="grating" />
+<polygon points="64.00,246.00 130.00,246.00 130.00,226.00 64.00,226.00" class="gravel" />
+<polyline points="130.00,286.00 130.00,242.00 141.40,238.40 141.40,261.40 154.60,261.40 154.60,238.00 173.00,238.00 173.00,286.00" class="mem"/>
+<polyline points="149.20,189.20 151.20,192.00 150.80,210.00 150.60,233.00 140.00,237.60 131.00,234.00 122.00,229.00" class="film"/>
+<circle cx="59.00" cy="226.00" r="1.20" class="blk"/>
+<line x1="54.00" y1="258.00" x2="68.00" y2="258.00" class="pipeh"/>
+<line x1="126.00" y1="258.00" x2="140.00" y2="258.00" class="pipeh"/>
+<line x1="154.00" y1="190.00" x2="182.00" y2="190.00" class="wline"/>
+<text x="181.00" y="189.20" font-size="1.9" text-anchor="end" class="wlt">WL −0.02</text>
+<line x1="178.00" y1="188.00" x2="178.00" y2="256.40" class="dm"/>
+<line x1="175.80" y1="190.00" x2="180.20" y2="190.00" class="dm"/>
+<line x1="177.00" y1="191.00" x2="179.00" y2="189.00" class="tick"/>
+<line x1="175.80" y1="236.00" x2="180.20" y2="236.00" class="dm"/>
+<line x1="177.00" y1="237.00" x2="179.00" y2="235.00" class="tick"/>
+<line x1="175.80" y1="254.40" x2="180.20" y2="254.40" class="dm"/>
+<line x1="177.00" y1="255.40" x2="179.00" y2="253.40" class="tick"/>
+<text x="177.00" y="213.00" font-size="2.0" text-anchor="middle" class="dt" transform="rotate(-90 177.00 213.00)">230</text>
+<text x="177.00" y="245.20" font-size="2.0" text-anchor="middle" class="dt" transform="rotate(-90 177.00 245.20)">92</text>
+<line x1="60.00" y1="183.00" x2="134.00" y2="183.00" class="dm"/>
+<line x1="62.00" y1="180.80" x2="62.00" y2="185.20" class="dm"/>
+<line x1="61.00" y1="184.00" x2="63.00" y2="182.00" class="tick"/>
+<line x1="132.00" y1="180.80" x2="132.00" y2="185.20" class="dm"/>
+<line x1="131.00" y1="184.00" x2="133.00" y2="182.00" class="tick"/>
+<text x="97.00" y="182.00" font-size="2.0" text-anchor="middle" class="dt">รางกว้าง 350</text>
+<line x1="140.00" y1="268.00" x2="156.00" y2="268.00" class="dm"/>
+<line x1="142.00" y1="265.80" x2="142.00" y2="270.20" class="dm"/>
+<line x1="141.00" y1="269.00" x2="143.00" y2="267.00" class="tick"/>
+<line x1="154.00" y1="265.80" x2="154.00" y2="270.20" class="dm"/>
+<line x1="153.00" y1="269.00" x2="155.00" y2="267.00" class="tick"/>
+<text x="148.00" y="267.00" font-size="2.0" text-anchor="middle" class="dt">60</text>
+<line x1="68.00" y1="184.00" x2="68.00" y2="192.00" class="dm"/>
+<line x1="65.80" y1="186.00" x2="70.20" y2="186.00" class="dm"/>
+<line x1="67.00" y1="187.00" x2="69.00" y2="185.00" class="tick"/>
+<line x1="65.80" y1="190.00" x2="70.20" y2="190.00" class="dm"/>
+<line x1="67.00" y1="191.00" x2="69.00" y2="189.00" class="tick"/>
+<text x="67.00" y="188.00" font-size="2.0" text-anchor="middle" class="dt" transform="rotate(-90 67.00 188.00)">20</text>
+<line x1="68.00" y1="224.00" x2="68.00" y2="255.60" class="dm"/>
+<line x1="65.80" y1="226.00" x2="70.20" y2="226.00" class="dm"/>
+<line x1="67.00" y1="227.00" x2="69.00" y2="225.00" class="tick"/>
+<line x1="65.80" y1="246.00" x2="70.20" y2="246.00" class="dm"/>
+<line x1="67.00" y1="247.00" x2="69.00" y2="245.00" class="tick"/>
+<line x1="65.80" y1="253.60" x2="70.20" y2="253.60" class="dm"/>
+<line x1="67.00" y1="254.60" x2="69.00" y2="252.60" class="tick"/>
+<text x="67.00" y="236.00" font-size="2.0" text-anchor="middle" class="dt" transform="rotate(-90 67.00 236.00)">100</text>
+<text x="67.00" y="249.80" font-size="2.0" text-anchor="middle" class="dt" transform="rotate(-90 67.00 249.80)">38</text>
+<circle cx="148.00" cy="206.00" r="0.45" class="dot"/>
+<line x1="148.00" y1="206.00" x2="160.00" y2="196.00" class="ld"/>
+<circle cx="160.00" cy="196.00" r="2.3" class="bub"/>
+<text x="160.00" y="196.85" font-size="2.2" text-anchor="middle" class="bt" font-weight="700">1</text>
+<circle cx="151.00" cy="246.00" r="0.45" class="dot"/>
+<line x1="151.00" y1="246.00" x2="169.00" y2="250.00" class="ld"/>
+<circle cx="169.00" cy="250.00" r="2.3" class="bub"/>
+<text x="169.00" y="250.85" font-size="2.2" text-anchor="middle" class="bt" font-weight="700">2</text>
+<circle cx="142.00" cy="258.00" r="0.45" class="dot"/>
+<line x1="142.00" y1="258.00" x2="128.00" y2="266.00" class="ld"/>
+<circle cx="128.00" cy="266.00" r="2.3" class="bub"/>
+<text x="128.00" y="266.85" font-size="2.2" text-anchor="middle" class="bt" font-weight="700">A3</text>
+<circle cx="148.00" cy="255.00" r="0.45" class="dot"/>
+<line x1="148.00" y1="255.00" x2="160.00" y2="267.00" class="ld"/>
+<circle cx="160.00" cy="267.00" r="2.3" class="bub"/>
+<text x="160.00" y="267.85" font-size="2.2" text-anchor="middle" class="bt" font-weight="700">A1</text>
+<circle cx="149.76" cy="236.00" r="0.45" class="dot"/>
+<line x1="149.76" y1="236.00" x2="167.76" y2="232.00" class="ld"/>
+<circle cx="167.76" cy="232.00" r="2.3" class="bub"/>
+<text x="167.76" y="232.85" font-size="2.2" text-anchor="middle" class="bt" font-weight="700">A2</text>
+<circle cx="136.00" cy="238.00" r="0.45" class="dot"/>
+<line x1="136.00" y1="238.00" x2="130.00" y2="222.00" class="ld"/>
+<circle cx="130.00" cy="222.00" r="2.3" class="bub"/>
+<text x="130.00" y="222.85" font-size="2.2" text-anchor="middle" class="bt" font-weight="700">A4</text>
+<circle cx="130.00" cy="251.00" r="0.45" class="dot"/>
+<line x1="130.00" y1="251.00" x2="120.00" y2="261.00" class="ld"/>
+<circle cx="120.00" cy="261.00" r="2.3" class="bub"/>
+<text x="120.00" y="261.85" font-size="2.2" text-anchor="middle" class="bt" font-weight="700">A5</text>
+<circle cx="102.00" cy="250.00" r="0.45" class="dot"/>
+<line x1="102.00" y1="250.00" x2="114.00" y2="266.00" class="ld"/>
+<circle cx="114.00" cy="266.00" r="2.3" class="bub"/>
+<text x="114.00" y="266.85" font-size="2.2" text-anchor="middle" class="bt" font-weight="700">3</text>
+<circle cx="92.00" cy="236.00" r="0.45" class="dot"/>
+<line x1="92.00" y1="236.00" x2="86.00" y2="216.00" class="ld"/>
+<circle cx="86.00" cy="216.00" r="2.3" class="bub"/>
+<text x="86.00" y="216.85" font-size="2.2" text-anchor="middle" class="bt" font-weight="700">4</text>
+<circle cx="130.00" cy="266.00" r="0.45" class="dot"/>
+<line x1="130.00" y1="266.00" x2="130.00" y2="274.00" class="ld"/>
+<circle cx="130.00" cy="274.00" r="2.3" class="bub"/>
+<text x="130.00" y="274.85" font-size="2.2" text-anchor="middle" class="bt" font-weight="700">7</text>
+<circle cx="173.40" cy="252.00" r="0.45" class="dot"/>
+<line x1="173.40" y1="252.00" x2="183.40" y2="258.00" class="ld"/>
+<circle cx="183.40" cy="258.00" r="2.3" class="bub"/>
+<text x="183.40" y="258.85" font-size="2.2" text-anchor="middle" class="bt" font-weight="700">15</text>
+<circle cx="56.00" cy="190.00" r="0.45" class="dot"/>
+<line x1="56.00" y1="190.00" x2="64.00" y2="176.00" class="ld"/>
+<circle cx="64.00" cy="176.00" r="2.3" class="bub"/>
+<text x="64.00" y="176.85" font-size="2.2" text-anchor="middle" class="bt" font-weight="700">17</text>
+<text x="200.00" y="190.00" font-size="3.6" text-anchor="start" class="tx" font-weight="700">รายละเอียด A  ขอบกระจก + รางกรวด</text>
+<line x1="200.00" y1="191.50" x2="326.00" y2="191.50" class="th"/>
+<text x="200.00" y="195.50" font-size="2.1" text-anchor="start" class="mut">มาตราส่วน 1:5</text>
+<text x="200.00" y="202.00" font-size="2.2" text-anchor="start" class="tx" font-weight="700">A1</text>
+<text x="207.00" y="202.00" font-size="2.1" text-anchor="start" class="tx">ยางรองกระจก (setting block) EPDM 70–80 Shore A หนา 5</text>
+<text x="207.00" y="205.00" font-size="2.1" text-anchor="start" class="tx">มม. ยาว 100 มม. 2 จุด/แผ่น ที่ระยะ L/4</text>
+<text x="207.00" y="208.00" font-size="2.1" text-anchor="start" class="tx">ปรับระดับขอบบนด้วยเลเซอร์ ±1.5 มม.</text>
+<text x="200.00" y="212.20" font-size="2.2" text-anchor="start" class="tx" font-weight="700">A2</text>
+<text x="207.00" y="212.20" font-size="2.1" text-anchor="start" class="tx">ซิลิโคนชนิด neutral cure สำหรับงานแช่น้ำ ปิดรอยต่อ</text>
+<text x="207.00" y="215.20" font-size="2.1" text-anchor="start" class="tx">channel–กระจก ทั้งสองด้าน ขัดเรียบไม่ให้นูนเหนือ</text>
+<text x="207.00" y="218.20" font-size="2.1" text-anchor="start" class="tx">channel</text>
+<text x="200.00" y="222.40" font-size="2.2" text-anchor="start" class="tx" font-weight="700">A3</text>
+<text x="207.00" y="222.40" font-size="2.1" text-anchor="start" class="tx">ปูนนอนชริ้งค์ (non-shrink grout) อัดเต็มร่อง</text>
+<text x="207.00" y="225.40" font-size="2.1" text-anchor="start" class="tx">หลังจัดระดับ U-channel ครั้งแรก ±2 มม.</text>
+<text x="200.00" y="229.60" font-size="2.2" text-anchor="start" class="tx" font-weight="700">A4</text>
+<text x="207.00" y="229.60" font-size="2.1" text-anchor="start" class="tx">ปาดเอียงหัวผนังด้านถัง 1:2.5</text>
+<text x="207.00" y="232.60" font-size="2.1" text-anchor="start" class="tx">ให้น้ำจากผิวกระจกลงรางโดยไม่ขัง</text>
+<text x="200.00" y="236.80" font-size="2.2" text-anchor="start" class="tx" font-weight="700">A5</text>
+<text x="207.00" y="236.80" font-size="2.1" text-anchor="start" class="tx">เว้นช่อง 10 มม. ระหว่างตะแกรงกับผนัง/กระจก</text>
+<text x="207.00" y="239.80" font-size="2.1" text-anchor="start" class="tx">ห้ามตะแกรงหรือกรวดแตะกระจก</text>
+<text x="200.00" y="244.00" font-size="2.2" text-anchor="start" class="red" font-weight="700">!</text>
+<text x="207.00" y="244.00" font-size="2.1" text-anchor="start" class="tx">รอยต่อกระจก (ถ้ามี) ไม่เกิน 1 จุด กว้าง 3 มม.</text>
+<text x="207.00" y="247.00" font-size="2.1" text-anchor="start" class="tx">ยาแนวซิลิโคนใส ปาดเสมอขอบบน · เปิดน้ำทดสอบไหลล้น 24</text>
+<text x="207.00" y="250.00" font-size="2.1" text-anchor="start" class="tx">ชม. ก่อนอัดปูนและยาแนวถาวร</text>
 <text x="222.00" y="20.00" font-size="3.0" text-anchor="start" class="tx" font-weight="700">หมายเหตุอ้างอิง (KEYNOTES)</text>
 <line x1="222.00" y1="21.50" x2="326.00" y2="21.50" class="th"/>
 <circle cx="224.20" cy="26.20" r="1.9" class="bub"/>
@@ -437,8 +464,8 @@
 <text x="227.50" y="52.20" font-size="2.05" text-anchor="start" class="tx">(ห้ามมีฝุ่น/ทรายปน)</text>
 <circle cx="224.20" cy="55.05" r="1.9" class="bub"/>
 <text x="224.20" y="55.80" font-size="1.9" text-anchor="middle" class="bt" font-weight="700">5</text>
-<text x="227.50" y="55.85" font-size="2.05" text-anchor="start" class="tx">ฝาบ่อสแตนเลส 316 แบบปูกระเบื้องทับ ขนาด 600×600</text>
-<text x="227.50" y="58.70" font-size="2.05" text-anchor="start" class="tx">ช่องเปิดสุทธิ 500×500 ขอบยาง EPDM</text>
+<text x="227.50" y="55.85" font-size="2.05" text-anchor="start" class="tx">ฝาบ่อสแตนเลส 316 แบบปูกระเบื้องทับ ขนาด 550×600</text>
+<text x="227.50" y="58.70" font-size="2.05" text-anchor="start" class="tx">ช่องเปิดสุทธิ 450×550 ขอบยาง EPDM</text>
 <circle cx="224.20" cy="61.55" r="1.9" class="bub"/>
 <text x="224.20" y="62.30" font-size="1.9" text-anchor="middle" class="bt" font-weight="700">6</text>
 <text x="227.50" y="62.35" font-size="2.05" text-anchor="start" class="tx">ปูนทราย + กระเบื้องลาน ผิว ±0.00 ลาดออกจากราง 1:100</text>
@@ -485,6 +512,11 @@
 <text x="224.20" y="123.20" font-size="1.9" text-anchor="middle" class="bt" font-weight="700">18</text>
 <text x="227.50" y="123.25" font-size="2.05" text-anchor="start" class="tx">รอยต่อ Expansion 10 มม. + Backer rod + PU sealant</text>
 <text x="227.50" y="126.10" font-size="2.05" text-anchor="start" class="tx">ระหว่างลานกับผนังถัง</text>
+<circle cx="224.20" cy="128.95" r="1.9" class="bub"/>
+<text x="224.20" y="129.70" font-size="1.9" text-anchor="middle" class="bt" font-weight="700">19</text>
+<text x="227.50" y="129.75" font-size="2.05" text-anchor="start" class="tx">คานขอบ คสล. 150×350 ต่อเนื่องกับพื้นฝาถัง รับขอบรางและลาน +</text>
+<text x="227.50" y="132.60" font-size="2.05" text-anchor="start" class="tx">คานซอย 150 ข้ามรางไปผนังสระ @1.20 (ผิวบน −0.338 รองตะแกรง)</text>
+<text x="227.50" y="135.45" font-size="2.05" text-anchor="start" class="tx">ใต้ตะแกรงเปิดโล่งให้น้ำลงถัง (วิศวกรโครงสร้างออกแบบเหล็ก)</text>
 <rect x="10.00" y="10.00" width="400.00" height="277.00" class="frame"/>
 <rect x="332.00" y="10.00" width="78.00" height="277.00" class="frame"/>
 <rect x="332" y="10" width="78" height="16" class="hdr"/>
@@ -519,9 +551,9 @@
 <text x="344.00" y="108.70" font-size="2.0" text-anchor="start" class="tx">02-12-2026</text>
 <text x="364.00" y="108.70" font-size="2.0" text-anchor="start" class="tx">ร่างแรก เสนอผู้ออกแบบ</text>
 <line x1="332.00" y1="110.30" x2="410.00" y2="110.30" class="tbl"/>
-<text x="334.00" y="113.70" font-size="2.0" text-anchor="start" class="tx"></text>
-<text x="344.00" y="113.70" font-size="2.0" text-anchor="start" class="tx"></text>
-<text x="364.00" y="113.70" font-size="2.0" text-anchor="start" class="tx"></text>
+<text x="334.00" y="113.70" font-size="2.0" text-anchor="start" class="tx">B</text>
+<text x="344.00" y="113.70" font-size="2.0" text-anchor="start" class="tx">02-12-2026</text>
+<text x="364.00" y="113.70" font-size="2.0" text-anchor="start" class="tx">เพิ่มคานขอบ+คานซอยใต้ราง</text>
 <line x1="332.00" y1="115.30" x2="410.00" y2="115.30" class="tbl"/>
 <text x="334.00" y="118.70" font-size="2.0" text-anchor="start" class="tx"></text>
 <text x="344.00" y="118.70" font-size="2.0" text-anchor="start" class="tx"></text>

@@ -48,6 +48,7 @@
  .wline{stroke:#1f6fa8;stroke-width:0.25;stroke-dasharray:2 0.7}
  .wlt{fill:#1f6fa8 !important}
  .film{fill:none;stroke:#1f6fa8;stroke-width:0.45;marker-end:url(#ar)}
+ .ribf{fill:#f1f1ef;fill-opacity:.95;stroke:none}
  .hid{fill:none;stroke:#333;stroke-width:0.22;stroke-dasharray:1.4 0.8}
  .th{stroke:#1b1b1b;stroke-width:0.18}
  .ld{stroke:#1b1b1b;stroke-width:0.15}
@@ -73,11 +74,22 @@
 <polygon points="52.00,56.00 140.00,56.00 140.00,48.00 52.00,48.00" class="cut" />
 <polygon points="102.00,200.00 110.00,200.00 110.00,56.00 102.00,56.00" class="cut" />
 <polygon points="60.00,200.00 88.00,200.00 88.00,56.00 60.00,56.00" class="fin" />
-<polygon points="61.60,140.00 86.40,140.00 86.40,116.00 61.60,116.00" class="ss" />
-<polygon points="64.00,138.00 84.00,138.00 84.00,118.00 64.00,118.00" class="fin" />
+<polygon points="61.60,140.00 84.40,140.00 84.40,116.00 61.60,116.00" class="ss" />
+<polygon points="64.00,138.00 82.00,138.00 82.00,118.00 64.00,118.00" class="fin" />
+<line x1="82.00" y1="200.00" x2="82.00" y2="140.00" class="hid"/>
+<line x1="82.00" y1="116.00" x2="82.00" y2="56.00" class="hid"/>
+<text x="95.00" y="152.60" font-size="1.6" text-anchor="middle" class="tx">คานซอย 150</text>
+<text x="95.00" y="104.60" font-size="1.6" text-anchor="middle" class="tx">คานซอย 150</text>
+<text x="80.00" y="184.00" font-size="1.7" text-anchor="end" class="tx" transform="rotate(-90 80.00 184.00)">คานขอบ 150×350</text>
 <text x="74.00" y="127.00" font-size="2.4" text-anchor="middle" class="tx" font-weight="700">MH</text>
-<text x="74.00" y="130.60" font-size="1.9" text-anchor="middle" class="tx">600×600</text>
+<text x="74.00" y="130.60" font-size="1.9" text-anchor="middle" class="tx">550×600</text>
 <polygon points="88.00,200.00 102.00,200.00 102.00,56.00 88.00,56.00" class="gravel" />
+<polygon points="88.00,155.00 102.00,155.00 102.00,149.00 88.00,149.00" class="hid" />
+<polygon points="88.20,154.80 101.80,154.80 101.80,149.20 88.20,149.20" class="ribf" />
+<text x="95.00" y="152.60" font-size="1.6" text-anchor="middle" class="tx">คานซอย</text>
+<polygon points="88.00,107.00 102.00,107.00 102.00,101.00 88.00,101.00" class="hid" />
+<polygon points="88.20,106.80 101.80,106.80 101.80,101.20 88.20,101.20" class="ribf" />
+<text x="95.00" y="104.60" font-size="1.6" text-anchor="middle" class="tx">คานซอย</text>
 <polygon points="104.85,200.00 105.55,200.00 105.55,56.00 104.85,56.00" class="glass" />
 <line x1="104.00" y1="200.00" x2="104.00" y2="56.00" class="hid"/>
 <line x1="106.40" y1="200.00" x2="106.40" y2="56.00" class="hid"/>
@@ -309,35 +321,37 @@
 <text x="272.00" y="39.60" font-size="2.0" text-anchor="start" class="tx">ให้ได้ปริมาตรใช้งาน ≥2.4 ม³</text>
 <text x="272.00" y="43.50" font-size="2.0" text-anchor="start" class="tx">3. เพิ่มท่อล้นฉุกเฉิน, level switch</text>
 <text x="272.00" y="46.40" font-size="2.0" text-anchor="start" class="tx">3 ระดับ, ระบบเติมน้ำที่ถัง</text>
-<text x="272.00" y="50.30" font-size="2.0" text-anchor="start" class="tx">4. ท่อ ø2" ในแผ่น 8 ใช้เป็น Main</text>
-<text x="272.00" y="53.20" font-size="2.0" text-anchor="start" class="tx">drain (P4) ยืนยันกับผู้ออกแบบระบบ</text>
-<text x="272.00" y="60.10" font-size="2.9" text-anchor="start" class="red" font-weight="700">ต้องยืนยันก่อนก่อสร้าง</text>
-<line x1="272.00" y1="61.60" x2="326.00" y2="61.60" class="th"/>
-<text x="272.00" y="66.60" font-size="2.0" text-anchor="start" class="tx">□ ความกว้างสระจริง / ความยาวถัง</text>
-<text x="272.00" y="70.30" font-size="2.0" text-anchor="start" class="tx">□ สี่เหลี่ยมกลางสระในแผ่น 52 (เสา</text>
-<text x="272.00" y="73.20" font-size="2.0" text-anchor="start" class="tx">หรือ ตอม่อใต้พื้น)</text>
-<text x="272.00" y="76.90" font-size="2.0" text-anchor="start" class="tx">□ เหล็กเสริมพื้นถังที่ลดระดับ +</text>
-<text x="272.00" y="79.80" font-size="2.0" text-anchor="start" class="tx">แรงยก (น้ำใต้ดินสูง)</text>
-<text x="272.00" y="83.50" font-size="2.0" text-anchor="start" class="tx">□ อัตราไหลปั๊มน้ำล้นต่อเมตรขอบ</text>
-<text x="272.00" y="86.40" font-size="2.0" text-anchor="start" class="tx">(ผู้ออกแบบระบบ)</text>
-<text x="272.00" y="90.10" font-size="2.0" text-anchor="start" class="tx">□ ระดับปั๊มในห้องเครื่อง (flooded</text>
-<text x="272.00" y="93.00" font-size="2.0" text-anchor="start" class="tx">suction / self-priming)</text>
-<text x="272.00" y="100.70" font-size="2.9" text-anchor="start" class="tx" font-weight="700">ลำดับงานและจุดตรวจ (QA)</text>
-<line x1="272.00" y1="102.20" x2="326.00" y2="102.20" class="th"/>
-<text x="272.00" y="107.20" font-size="2.0" text-anchor="start" class="tx">1. ฝัง sleeve, waterstop, ร่องกระจก</text>
-<text x="272.00" y="110.10" font-size="2.0" text-anchor="start" class="tx">ก่อนเท — ถ่ายรูปก่อนเท</text>
-<text x="272.00" y="113.80" font-size="2.0" text-anchor="start" class="tx">2. Ponding test สระ+ถัง 72 ชม.</text>
-<text x="272.00" y="116.70" font-size="2.0" text-anchor="start" class="tx">ระดับน้ำลดไม่เกิน 3 มม.</text>
-<text x="272.00" y="120.40" font-size="2.0" text-anchor="start" class="tx">3. ทากันซึม ต่อเนื่องเข้าร่องกระจก</text>
-<text x="272.00" y="124.10" font-size="2.0" text-anchor="start" class="tx">4. ติด U-channel ปรับระดับเลเซอร์</text>
-<text x="272.00" y="127.00" font-size="2.0" text-anchor="start" class="tx">±1.5 มม. แล้วอัด grout</text>
-<text x="272.00" y="130.70" font-size="2.0" text-anchor="start" class="tx">5. ติดกระจก บนยางรอง จัดระดับขอบบน</text>
-<text x="272.00" y="134.40" font-size="2.0" text-anchor="start" class="tx">6. เปิดปั๊มทดสอบน้ำล้น 24 ชม.</text>
-<text x="272.00" y="137.30" font-size="2.0" text-anchor="start" class="tx">ตรวจแผ่นน้ำต่อเนื่องทั้งแนว</text>
-<text x="272.00" y="141.00" font-size="2.0" text-anchor="start" class="tx">7. ยาแนวซิลิโคน → ติดเหล็กฉาก →</text>
-<text x="272.00" y="143.90" font-size="2.0" text-anchor="start" class="tx">ตะแกรง → โรยกรวด</text>
-<text x="272.00" y="147.60" font-size="2.0" text-anchor="start" class="tx">8. ทดสอบ level switch / ท่อล้น /</text>
-<text x="272.00" y="150.50" font-size="2.0" text-anchor="start" class="tx">ระบบเติมน้ำ</text>
+<text x="272.00" y="50.30" font-size="2.0" text-anchor="start" class="tx">5. เพิ่มคานขอบ 150×350 + คานซอย</text>
+<text x="272.00" y="53.20" font-size="2.0" text-anchor="start" class="tx">@1.20 ข้ามราง ใต้ตะแกรงเปิดลงถัง</text>
+<text x="272.00" y="57.10" font-size="2.0" text-anchor="start" class="tx">4. ท่อ ø2" ในแผ่น 8 ใช้เป็น Main</text>
+<text x="272.00" y="60.00" font-size="2.0" text-anchor="start" class="tx">drain (P4) ยืนยันกับผู้ออกแบบระบบ</text>
+<text x="272.00" y="66.90" font-size="2.9" text-anchor="start" class="red" font-weight="700">ต้องยืนยันก่อนก่อสร้าง</text>
+<line x1="272.00" y1="68.40" x2="326.00" y2="68.40" class="th"/>
+<text x="272.00" y="73.40" font-size="2.0" text-anchor="start" class="tx">□ ความกว้างสระจริง / ความยาวถัง</text>
+<text x="272.00" y="77.10" font-size="2.0" text-anchor="start" class="tx">□ สี่เหลี่ยมกลางสระในแผ่น 52 (เสา</text>
+<text x="272.00" y="80.00" font-size="2.0" text-anchor="start" class="tx">หรือ ตอม่อใต้พื้น)</text>
+<text x="272.00" y="83.70" font-size="2.0" text-anchor="start" class="tx">□ เหล็กเสริมพื้นถังที่ลดระดับ +</text>
+<text x="272.00" y="86.60" font-size="2.0" text-anchor="start" class="tx">แรงยก (น้ำใต้ดินสูง)</text>
+<text x="272.00" y="90.30" font-size="2.0" text-anchor="start" class="tx">□ อัตราไหลปั๊มน้ำล้นต่อเมตรขอบ</text>
+<text x="272.00" y="93.20" font-size="2.0" text-anchor="start" class="tx">(ผู้ออกแบบระบบ)</text>
+<text x="272.00" y="96.90" font-size="2.0" text-anchor="start" class="tx">□ ระดับปั๊มในห้องเครื่อง (flooded</text>
+<text x="272.00" y="99.80" font-size="2.0" text-anchor="start" class="tx">suction / self-priming)</text>
+<text x="272.00" y="107.50" font-size="2.9" text-anchor="start" class="tx" font-weight="700">ลำดับงานและจุดตรวจ (QA)</text>
+<line x1="272.00" y1="109.00" x2="326.00" y2="109.00" class="th"/>
+<text x="272.00" y="114.00" font-size="2.0" text-anchor="start" class="tx">1. ฝัง sleeve, waterstop, ร่องกระจก</text>
+<text x="272.00" y="116.90" font-size="2.0" text-anchor="start" class="tx">ก่อนเท — ถ่ายรูปก่อนเท</text>
+<text x="272.00" y="120.60" font-size="2.0" text-anchor="start" class="tx">2. Ponding test สระ+ถัง 72 ชม.</text>
+<text x="272.00" y="123.50" font-size="2.0" text-anchor="start" class="tx">ระดับน้ำลดไม่เกิน 3 มม.</text>
+<text x="272.00" y="127.20" font-size="2.0" text-anchor="start" class="tx">3. ทากันซึม ต่อเนื่องเข้าร่องกระจก</text>
+<text x="272.00" y="130.90" font-size="2.0" text-anchor="start" class="tx">4. ติด U-channel ปรับระดับเลเซอร์</text>
+<text x="272.00" y="133.80" font-size="2.0" text-anchor="start" class="tx">±1.5 มม. แล้วอัด grout</text>
+<text x="272.00" y="137.50" font-size="2.0" text-anchor="start" class="tx">5. ติดกระจก บนยางรอง จัดระดับขอบบน</text>
+<text x="272.00" y="141.20" font-size="2.0" text-anchor="start" class="tx">6. เปิดปั๊มทดสอบน้ำล้น 24 ชม.</text>
+<text x="272.00" y="144.10" font-size="2.0" text-anchor="start" class="tx">ตรวจแผ่นน้ำต่อเนื่องทั้งแนว</text>
+<text x="272.00" y="147.80" font-size="2.0" text-anchor="start" class="tx">7. ยาแนวซิลิโคน → ติดเหล็กฉาก →</text>
+<text x="272.00" y="150.70" font-size="2.0" text-anchor="start" class="tx">ตะแกรง → โรยกรวด</text>
+<text x="272.00" y="154.40" font-size="2.0" text-anchor="start" class="tx">8. ทดสอบ level switch / ท่อล้น /</text>
+<text x="272.00" y="157.30" font-size="2.0" text-anchor="start" class="tx">ระบบเติมน้ำ</text>
 <rect x="10.00" y="10.00" width="400.00" height="277.00" class="frame"/>
 <rect x="332.00" y="10.00" width="78.00" height="277.00" class="frame"/>
 <rect x="332" y="10" width="78" height="16" class="hdr"/>
@@ -372,9 +386,9 @@
 <text x="344.00" y="108.70" font-size="2.0" text-anchor="start" class="tx">02-12-2026</text>
 <text x="364.00" y="108.70" font-size="2.0" text-anchor="start" class="tx">ร่างแรก เสนอผู้ออกแบบ</text>
 <line x1="332.00" y1="110.30" x2="410.00" y2="110.30" class="tbl"/>
-<text x="334.00" y="113.70" font-size="2.0" text-anchor="start" class="tx"></text>
-<text x="344.00" y="113.70" font-size="2.0" text-anchor="start" class="tx"></text>
-<text x="364.00" y="113.70" font-size="2.0" text-anchor="start" class="tx"></text>
+<text x="334.00" y="113.70" font-size="2.0" text-anchor="start" class="tx">B</text>
+<text x="344.00" y="113.70" font-size="2.0" text-anchor="start" class="tx">02-12-2026</text>
+<text x="364.00" y="113.70" font-size="2.0" text-anchor="start" class="tx">เพิ่มคานขอบ+คานซอยใต้ราง</text>
 <line x1="332.00" y1="115.30" x2="410.00" y2="115.30" class="tbl"/>
 <text x="334.00" y="118.70" font-size="2.0" text-anchor="start" class="tx"></text>
 <text x="344.00" y="118.70" font-size="2.0" text-anchor="start" class="tx"></text>
