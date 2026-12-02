@@ -1,0 +1,407 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 297" class="sheet" role="img" aria-label="SD-02 Plan and schedules">
+<defs>
+<pattern id="conc" patternUnits="userSpaceOnUse" width="7" height="7">
+ <rect width="7" height="7" fill="#f1f1ef"/>
+ <circle cx="1.2" cy="1.5" r="0.18" fill="#555"/><circle cx="4.6" cy="2.4" r="0.14" fill="#555"/>
+ <circle cx="2.8" cy="5.4" r="0.16" fill="#555"/><circle cx="6.2" cy="6.0" r="0.12" fill="#555"/>
+ <path d="M4.6 4.4 l0.9 0 l-0.45 -0.8 z" fill="none" stroke="#555" stroke-width="0.12"/>
+ <path d="M0.8 3.6 l0.7 0.2 l-0.5 -0.6 z" fill="none" stroke="#555" stroke-width="0.12"/>
+</pattern>
+<pattern id="earth" patternUnits="userSpaceOnUse" width="5" height="5" patternTransform="rotate(45)">
+ <rect width="5" height="5" fill="#fbfaf7"/><line x1="0" y1="0" x2="0" y2="5" stroke="#b8ab97" stroke-width="0.2"/>
+</pattern>
+<pattern id="lean" patternUnits="userSpaceOnUse" width="2" height="2">
+ <rect width="2" height="2" fill="#e9e6df"/><circle cx="1" cy="1" r="0.15" fill="#8d8471"/>
+</pattern>
+<pattern id="gravel" patternUnits="userSpaceOnUse" width="3.2" height="2.6">
+ <rect width="3.2" height="2.6" fill="#f4f1ea"/>
+ <ellipse cx="0.9" cy="0.8" rx="0.75" ry="0.55" fill="#ddd6c7" stroke="#6e6556" stroke-width="0.12"/>
+ <ellipse cx="2.5" cy="1.9" rx="0.6" ry="0.5" fill="#cfc6b3" stroke="#6e6556" stroke-width="0.12"/>
+</pattern>
+<pattern id="grout" patternUnits="userSpaceOnUse" width="1.5" height="1.5">
+ <rect width="1.5" height="1.5" fill="#d9d4cb"/><circle cx="0.7" cy="0.7" r="0.12" fill="#6b6455"/>
+</pattern>
+<marker id="ar" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#1f6fa8"/></marker>
+</defs>
+<style>
+ .sheet text{font-family:'Sarabun','Loma','Noto Sans Thai',sans-serif;fill:#1b1b1b}
+ .paper{fill:#fff}
+ .frame{fill:none;stroke:#1b1b1b;stroke-width:0.5}
+ .frame2{fill:none;stroke:#1b1b1b;stroke-width:0.25}
+ .cut{fill:url(#conc);stroke:#111;stroke-width:0.55;stroke-linejoin:round}
+ .earth{fill:url(#earth);stroke:none}
+ .lean{fill:url(#lean);stroke:#333;stroke-width:0.18}
+ .white{fill:#fff;stroke:none}
+ .water{fill:#dcEEF8;stroke:none}
+ .glass{fill:#b9e3ec;stroke:#0e6f86;stroke-width:0.3}
+ .ss{fill:#9aa3ab;stroke:#333;stroke-width:0.2}
+ .grating{fill:#5f7f5a;stroke:#203a1c;stroke-width:0.2}
+ .gravel{fill:url(#gravel);stroke:#6e6556;stroke-width:0.2}
+ .grout{fill:url(#grout);stroke:#333;stroke-width:0.15}
+ .fin{fill:#e4e0d6;stroke:#555;stroke-width:0.15}
+ .tile{fill:#7fb0c8;stroke:#2f5f77;stroke-width:0.12}
+ .mem{fill:none;stroke:#c23b22;stroke-width:0.35;stroke-dasharray:1.2 0.6}
+ .blk{fill:#222;stroke:none}
+ .pipe{fill:#e9eef2;stroke:#1d3d57;stroke-width:0.3}
+ .pipeh{fill:none;stroke:#1d3d57;stroke-width:0.25;stroke-dasharray:1.6 0.8}
+ .flange{fill:#1d3d57;stroke:none}
+ .wline{stroke:#1f6fa8;stroke-width:0.25;stroke-dasharray:2 0.7}
+ .wlt{fill:#1f6fa8 !important}
+ .film{fill:none;stroke:#1f6fa8;stroke-width:0.45;marker-end:url(#ar)}
+ .hid{fill:none;stroke:#333;stroke-width:0.22;stroke-dasharray:1.4 0.8}
+ .th{stroke:#1b1b1b;stroke-width:0.18}
+ .ld{stroke:#1b1b1b;stroke-width:0.15}
+ .dot{fill:#1b1b1b}
+ .bub{fill:#fff;stroke:#1b1b1b;stroke-width:0.25}
+ .dm{stroke:#444;stroke-width:0.15}
+ .tick{stroke:#111;stroke-width:0.4}
+ .dt{fill:#222}
+ .lvtri{fill:#1b1b1b}
+ .cl{stroke:#666;stroke-width:0.18;stroke-dasharray:4 1 0.6 1}
+ .red{fill:#c23b22 !important}
+ .mut{fill:#5b5b5b !important}
+ .stamp{fill:none;stroke:#c23b22;stroke-width:0.5}
+ .hdr{fill:#1b1b1b}
+ .hdrt{fill:#fff !important}
+ .tbl{stroke:#1b1b1b;stroke-width:0.15}
+ .band{fill:#eef3f6}
+</style>
+<rect class="paper" x="0" y="0" width="420" height="297"/>
+<polygon points="110.00,200.00 140.00,200.00 140.00,56.00 110.00,56.00" class="water" />
+<polygon points="52.00,208.00 60.00,208.00 60.00,48.00 52.00,48.00" class="cut" />
+<polygon points="52.00,208.00 140.00,208.00 140.00,200.00 52.00,200.00" class="cut" />
+<polygon points="52.00,56.00 140.00,56.00 140.00,48.00 52.00,48.00" class="cut" />
+<polygon points="102.00,200.00 110.00,200.00 110.00,56.00 102.00,56.00" class="cut" />
+<polygon points="60.00,200.00 88.00,200.00 88.00,56.00 60.00,56.00" class="fin" />
+<polygon points="61.60,140.00 86.40,140.00 86.40,116.00 61.60,116.00" class="ss" />
+<polygon points="64.00,138.00 84.00,138.00 84.00,118.00 64.00,118.00" class="fin" />
+<text x="74.00" y="127.00" font-size="2.4" text-anchor="middle" class="tx" font-weight="700">MH</text>
+<text x="74.00" y="130.60" font-size="1.9" text-anchor="middle" class="tx">600×600</text>
+<polygon points="88.00,200.00 102.00,200.00 102.00,56.00 88.00,56.00" class="gravel" />
+<polygon points="104.85,200.00 105.55,200.00 105.55,56.00 104.85,56.00" class="glass" />
+<line x1="104.00" y1="200.00" x2="104.00" y2="56.00" class="hid"/>
+<line x1="106.40" y1="200.00" x2="106.40" y2="56.00" class="hid"/>
+<polygon points="60.00,136.00 76.00,136.00 76.00,120.00 60.00,120.00" class="hid" />
+<line x1="76.00" y1="136.00" x2="60.00" y2="120.00" class="hid"/>
+<line x1="60.00" y1="136.00" x2="76.00" y2="120.00" class="hid"/>
+<line x1="88.00" y1="200.00" x2="88.00" y2="56.00" class="th"/>
+<polygon points="34.00,129.60 62.00,129.60 62.00,126.40 34.00,126.40" class="pipeh" />
+<text x="33.20" y="123.20" font-size="2.2" text-anchor="end" class="tx" font-weight="700">P1</text>
+<polygon points="34.00,77.60 62.00,77.60 62.00,74.40 34.00,74.40" class="pipeh" />
+<text x="33.20" y="76.80" font-size="2.2" text-anchor="end" class="tx" font-weight="700">P2</text>
+<polygon points="34.00,105.60 62.00,105.60 62.00,102.40 34.00,102.40" class="pipeh" />
+<text x="33.20" y="104.80" font-size="2.2" text-anchor="end" class="tx" font-weight="700">P3</text>
+<polygon points="34.00,161.60 62.00,161.60 62.00,158.40 34.00,158.40" class="pipeh" />
+<text x="33.20" y="160.80" font-size="2.2" text-anchor="end" class="tx" font-weight="700">P5</text>
+<polygon points="98.00,177.20 138.00,177.20 138.00,174.80 98.00,174.80" class="pipeh" />
+<text x="137.00" y="174.40" font-size="2.0" text-anchor="end" class="tx" font-weight="700">P4 จาก Main drain</text>
+<line x1="70.00" y1="156.00" x2="70.00" y2="140.00" class="wline" marker-end="url(#ar)"/>
+<line x1="70.00" y1="100.00" x2="70.00" y2="116.00" class="wline" marker-end="url(#ar)"/>
+<text x="76.80" y="160.00" font-size="1.8" text-anchor="start" class="wlt">ลาด 1:100 (พื้นถัง)</text>
+<line x1="31.20" y1="128.00" x2="140.00" y2="128.00" class="cl"/>
+<path d="M31.20,128.00 l0,-6" stroke="#111" stroke-width="0.5" marker-end="url(#ar)"/>
+<circle cx="31.20" cy="132.00" r="3" class="bub"/>
+<text x="31.20" y="132.80" font-size="2.0" text-anchor="middle" class="tx" font-weight="700">S1</text>
+<path d="M140.00,128.00 l0,-6" stroke="#111" stroke-width="0.5" marker-end="url(#ar)"/>
+<circle cx="140.00" cy="132.00" r="3" class="bub"/>
+<text x="140.00" y="132.80" font-size="2.0" text-anchor="middle" class="tx" font-weight="700">S1</text>
+<text x="125.20" y="92.00" font-size="2.8" text-anchor="middle" class="tx" font-weight="700">สระว่ายน้ำ</text>
+<text x="125.20" y="98.00" font-size="2.0" text-anchor="middle" class="mut">(ต่อเนื่อง)</text>
+<text x="95.00" y="80.00" font-size="2.0" text-anchor="middle" class="tx" transform="rotate(-90 95.00 80.00)">รางกรวด</text>
+<text x="106.40" y="78.00" font-size="1.9" text-anchor="start" class="tx" transform="rotate(-90 106.40 78.00)">กระจก 8+8</text>
+<text x="74.00" y="88.00" font-size="2.0" text-anchor="middle" class="tx" transform="rotate(-90 74.00 88.00)">พื้นฝาถัง</text>
+<text x="68.00" y="144.00" font-size="1.8" text-anchor="middle" class="tx">บ่อพัก</text>
+<line x1="50.00" y1="31.20" x2="112.00" y2="31.20" class="dm"/>
+<line x1="52.00" y1="29.00" x2="52.00" y2="33.40" class="dm"/>
+<line x1="51.00" y1="32.20" x2="53.00" y2="30.20" class="tick"/>
+<line x1="60.00" y1="29.00" x2="60.00" y2="33.40" class="dm"/>
+<line x1="59.00" y1="32.20" x2="61.00" y2="30.20" class="tick"/>
+<line x1="88.00" y1="29.00" x2="88.00" y2="33.40" class="dm"/>
+<line x1="87.00" y1="32.20" x2="89.00" y2="30.20" class="tick"/>
+<line x1="102.00" y1="29.00" x2="102.00" y2="33.40" class="dm"/>
+<line x1="101.00" y1="32.20" x2="103.00" y2="30.20" class="tick"/>
+<line x1="110.00" y1="29.00" x2="110.00" y2="33.40" class="dm"/>
+<line x1="109.00" y1="32.20" x2="111.00" y2="30.20" class="tick"/>
+<text x="56.00" y="30.20" font-size="2.0" text-anchor="middle" class="dt">200</text>
+<text x="74.00" y="30.20" font-size="2.0" text-anchor="middle" class="dt">700</text>
+<text x="95.00" y="30.20" font-size="2.0" text-anchor="middle" class="dt">350</text>
+<text x="106.00" y="30.20" font-size="2.0" text-anchor="middle" class="dt">200</text>
+<line x1="27.20" y1="46.00" x2="27.20" y2="210.00" class="dm"/>
+<line x1="25.00" y1="208.00" x2="29.40" y2="208.00" class="dm"/>
+<line x1="26.20" y1="209.00" x2="28.20" y2="207.00" class="tick"/>
+<line x1="25.00" y1="200.00" x2="29.40" y2="200.00" class="dm"/>
+<line x1="26.20" y1="201.00" x2="28.20" y2="199.00" class="tick"/>
+<line x1="25.00" y1="56.00" x2="29.40" y2="56.00" class="dm"/>
+<line x1="26.20" y1="57.00" x2="28.20" y2="55.00" class="tick"/>
+<line x1="25.00" y1="48.00" x2="29.40" y2="48.00" class="dm"/>
+<line x1="26.20" y1="49.00" x2="28.20" y2="47.00" class="tick"/>
+<text x="26.20" y="204.00" font-size="2.0" text-anchor="middle" class="dt" transform="rotate(-90 26.20 204.00)">200</text>
+<text x="26.20" y="128.00" font-size="2.0" text-anchor="middle" class="dt" transform="rotate(-90 26.20 128.00)">3600 *</text>
+<text x="26.20" y="52.00" font-size="2.0" text-anchor="middle" class="dt" transform="rotate(-90 26.20 52.00)">200</text>
+<line x1="80.80" y1="138.00" x2="80.80" y2="202.00" class="dm"/>
+<line x1="78.60" y1="200.00" x2="83.00" y2="200.00" class="dm"/>
+<line x1="79.80" y1="201.00" x2="81.80" y2="199.00" class="tick"/>
+<line x1="78.60" y1="140.00" x2="83.00" y2="140.00" class="dm"/>
+<line x1="79.80" y1="141.00" x2="81.80" y2="139.00" class="tick"/>
+<text x="79.80" y="170.00" font-size="2.0" text-anchor="middle" class="dt" transform="rotate(-90 79.80 170.00)">1500</text>
+<line x1="80.80" y1="54.00" x2="80.80" y2="118.00" class="dm"/>
+<line x1="78.60" y1="116.00" x2="83.00" y2="116.00" class="dm"/>
+<line x1="79.80" y1="117.00" x2="81.80" y2="115.00" class="tick"/>
+<line x1="78.60" y1="56.00" x2="83.00" y2="56.00" class="dm"/>
+<line x1="79.80" y1="57.00" x2="81.80" y2="55.00" class="tick"/>
+<text x="79.80" y="86.00" font-size="2.0" text-anchor="middle" class="dt" transform="rotate(-90 79.80 86.00)">1500</text>
+<text x="30.00" y="235.00" font-size="3.6" text-anchor="start" class="tx" font-weight="700">แปลน SURGE TANK + รางกรวด</text>
+<line x1="30.00" y1="236.50" x2="130.00" y2="236.50" class="th"/>
+<text x="32.00" y="240.50" font-size="2.1" text-anchor="start" class="mut">มาตราส่วน 1:25</text>
+<text x="32.00" y="246.00" font-size="2.0" text-anchor="start" class="red">* ความยาวภายใน 3,600 ประมาณจากความกว้างสระ ~4.00 ม.</text>
+<text x="32.00" y="249.50" font-size="2.0" text-anchor="start" class="red">  ต้องยืนยันจากแบบ/หน้างานก่อนสั่งกระจกและตะแกรง</text>
+<text x="32.00" y="257.00" font-size="2.4" text-anchor="start" class="tx" font-weight="700">สัญลักษณ์</text>
+<rect x="32.00" y="260.00" width="6.00" height="4.00" class="cut"/>
+<text x="40.00" y="263.20" font-size="1.9" text-anchor="start" class="tx">คอนกรีตเสริมเหล็ก (ตัด)</text>
+<rect x="66.00" y="260.00" width="6.00" height="4.00" class="gravel"/>
+<text x="74.00" y="263.20" font-size="1.9" text-anchor="start" class="tx">กรวดบนตะแกรง</text>
+<rect x="100.00" y="260.00" width="6.00" height="4.00" class="glass"/>
+<text x="108.00" y="263.20" font-size="1.9" text-anchor="start" class="tx">กระจกขอบล้น</text>
+<rect x="32.00" y="266.00" width="6.00" height="4.00" class="water"/>
+<text x="40.00" y="269.20" font-size="1.9" text-anchor="start" class="tx">น้ำ</text>
+<rect x="66.00" y="266.00" width="6.00" height="4.00" class="fin"/>
+<text x="74.00" y="269.20" font-size="1.9" text-anchor="start" class="tx">พื้นสำเร็จ / ฝาบ่อ</text>
+<line x1="32.00" y1="274.00" x2="40.00" y2="274.00" class="hid"/>
+<text x="42.00" y="275.00" font-size="1.9" text-anchor="start" class="tx">ซ่อน / ใต้พื้น</text>
+<line x1="66.00" y1="274.00" x2="74.00" y2="274.00" class="mem"/>
+<text x="76.00" y="275.00" font-size="1.9" text-anchor="start" class="tx">ชั้นกันซึม</text>
+<text x="158.00" y="20.00" font-size="3.0" text-anchor="start" class="tx" font-weight="700">ตารางระดับ (LEVEL SCHEDULE)</text>
+<rect x="158.00" y="22.50" width="106.00" height="4.6" class="band"/>
+<text x="159.50" y="25.70" font-size="2.0" text-anchor="start" class="tx" font-weight="700">ระดับ (ม.)</text>
+<text x="181.50" y="25.70" font-size="2.0" text-anchor="start" class="tx" font-weight="700">ตำแหน่ง</text>
+<text x="229.50" y="25.70" font-size="2.0" text-anchor="start" class="tx" font-weight="700">หมายเหตุ</text>
+<line x1="158.00" y1="22.50" x2="264.00" y2="22.50" class="tbl"/>
+<line x1="158.00" y1="27.10" x2="264.00" y2="27.10" class="tbl"/>
+<text x="159.50" y="30.30" font-size="2.0" text-anchor="start" class="tx">±0.00</text>
+<text x="181.50" y="30.30" font-size="2.0" text-anchor="start" class="tx">ผิวลาน / ขอบรางฝั่งลาน / ฝาบ่อ</text>
+<text x="229.50" y="30.30" font-size="2.0" text-anchor="start" class="tx">อ้างอิงแบบสถาปัตย์</text>
+<line x1="158.00" y1="31.70" x2="264.00" y2="31.70" class="dm"/>
+<text x="159.50" y="34.90" font-size="2.0" text-anchor="start" class="tx">−0.02</text>
+<text x="181.50" y="34.90" font-size="2.0" text-anchor="start" class="tx">ขอบบนกระจก = ระดับน้ำสระ</text>
+<text x="229.50" y="34.90" font-size="2.0" text-anchor="start" class="tx">ความคลาดเคลื่อน ±1.5 มม.</text>
+<line x1="158.00" y1="36.30" x2="264.00" y2="36.30" class="dm"/>
+<text x="159.50" y="39.50" font-size="2.0" text-anchor="start" class="tx">−0.20</text>
+<text x="181.50" y="39.50" font-size="2.0" text-anchor="start" class="tx">ผิวบนกรวด</text>
+<text x="229.50" y="39.50" font-size="2.0" text-anchor="start" class="tx"></text>
+<line x1="158.00" y1="40.90" x2="264.00" y2="40.90" class="dm"/>
+<text x="159.50" y="44.10" font-size="2.0" text-anchor="start" class="tx">−0.25</text>
+<text x="181.50" y="44.10" font-size="2.0" text-anchor="start" class="tx">หัวผนังสระ คสล. (ร่องกระจก)</text>
+<text x="229.50" y="44.10" font-size="2.0" text-anchor="start" class="tx"></text>
+<line x1="158.00" y1="45.50" x2="264.00" y2="45.50" class="dm"/>
+<text x="159.50" y="48.70" font-size="2.0" text-anchor="start" class="tx">−0.30</text>
+<text x="181.50" y="48.70" font-size="2.0" text-anchor="start" class="tx">ผิวบนตะแกรง FRP</text>
+<text x="229.50" y="48.70" font-size="2.0" text-anchor="start" class="tx"></text>
+<line x1="158.00" y1="50.10" x2="264.00" y2="50.10" class="dm"/>
+<text x="159.50" y="53.30" font-size="2.0" text-anchor="start" class="tx">−0.45</text>
+<text x="181.50" y="53.30" font-size="2.0" text-anchor="start" class="tx">EOF ท้องท่อล้นฉุกเฉิน</text>
+<text x="229.50" y="53.30" font-size="2.0" text-anchor="start" class="tx"></text>
+<line x1="158.00" y1="54.70" x2="264.00" y2="54.70" class="dm"/>
+<text x="159.50" y="57.90" font-size="2.0" text-anchor="start" class="tx">−0.55</text>
+<text x="181.50" y="57.90" font-size="2.0" text-anchor="start" class="tx">HWL น้ำในถังเมื่อปั๊มหยุด</text>
+<text x="229.50" y="57.90" font-size="2.0" text-anchor="start" class="tx">น้ำไหลกลับจากราง</text>
+<line x1="158.00" y1="59.30" x2="264.00" y2="59.30" class="dm"/>
+<text x="159.50" y="62.50" font-size="2.0" text-anchor="start" class="tx">−0.90 / −1.00</text>
+<text x="181.50" y="62.50" font-size="2.0" text-anchor="start" class="tx">เติมน้ำ OFF / ON</text>
+<text x="229.50" y="62.50" font-size="2.0" text-anchor="start" class="tx">Level switch</text>
+<line x1="158.00" y1="63.90" x2="264.00" y2="63.90" class="dm"/>
+<text x="159.50" y="67.10" font-size="2.0" text-anchor="start" class="tx">−1.10</text>
+<text x="181.50" y="67.10" font-size="2.0" text-anchor="start" class="tx">LLC ตัดปั๊ม  ·  TOS พื้นสระ</text>
+<text x="229.50" y="67.10" font-size="2.0" text-anchor="start" class="tx"></text>
+<line x1="158.00" y1="68.50" x2="264.00" y2="68.50" class="dm"/>
+<text x="159.50" y="71.70" font-size="2.0" text-anchor="start" class="tx">−1.35</text>
+<text x="181.50" y="71.70" font-size="2.0" text-anchor="start" class="tx">พื้นสำเร็จถัง (ลาด 1:100)</text>
+<text x="229.50" y="71.70" font-size="2.0" text-anchor="start" class="tx"></text>
+<line x1="158.00" y1="73.10" x2="264.00" y2="73.10" class="dm"/>
+<text x="159.50" y="76.30" font-size="2.0" text-anchor="start" class="tx">−1.40</text>
+<text x="181.50" y="76.30" font-size="2.0" text-anchor="start" class="tx">TOS พื้นถัง</text>
+<text x="229.50" y="76.30" font-size="2.0" text-anchor="start" class="red">! เปลี่ยนจาก −1.10</text>
+<line x1="158.00" y1="77.70" x2="264.00" y2="77.70" class="dm"/>
+<text x="159.50" y="80.90" font-size="2.0" text-anchor="start" class="tx">−1.60 / −1.80</text>
+<text x="181.50" y="80.90" font-size="2.0" text-anchor="start" class="tx">ก้นบ่อพัก / BOS ใต้บ่อพัก</text>
+<text x="229.50" y="80.90" font-size="2.0" text-anchor="start" class="red">! รอวิศวกรโครงสร้าง</text>
+<line x1="158.00" y1="82.30" x2="264.00" y2="82.30" class="dm"/>
+<line x1="158.00" y1="82.30" x2="264.00" y2="82.30" class="tbl"/>
+<text x="158.00" y="91.30" font-size="3.0" text-anchor="start" class="tx" font-weight="700">ท่อและช่องเปิด (PENETRATIONS)</text>
+<rect x="158.00" y="93.80" width="106.00" height="4.6" class="band"/>
+<text x="159.50" y="97.00" font-size="2.0" text-anchor="start" class="tx" font-weight="700">รหัส</text>
+<text x="169.50" y="97.00" font-size="2.0" text-anchor="start" class="tx" font-weight="700">รายการ</text>
+<text x="213.50" y="97.00" font-size="2.0" text-anchor="start" class="tx" font-weight="700">ขนาด</text>
+<text x="231.50" y="97.00" font-size="2.0" text-anchor="start" class="tx" font-weight="700">ระดับ CL</text>
+<text x="247.50" y="97.00" font-size="2.0" text-anchor="start" class="tx" font-weight="700">ผนัง</text>
+<line x1="158.00" y1="93.80" x2="264.00" y2="93.80" class="tbl"/>
+<line x1="158.00" y1="98.40" x2="264.00" y2="98.40" class="tbl"/>
+<text x="159.50" y="101.60" font-size="2.0" text-anchor="start" class="tx">P1</text>
+<text x="169.50" y="101.60" font-size="2.0" text-anchor="start" class="tx">ท่อดูดปั๊ม (จากบ่อพัก)</text>
+<text x="213.50" y="101.60" font-size="2.0" text-anchor="start" class="tx">ø75 (2½")</text>
+<text x="231.50" y="101.60" font-size="2.0" text-anchor="start" class="tx">−1.50</text>
+<text x="247.50" y="101.60" font-size="2.0" text-anchor="start" class="tx">ผนังนอก</text>
+<line x1="158.00" y1="103.00" x2="264.00" y2="103.00" class="dm"/>
+<text x="159.50" y="106.20" font-size="2.0" text-anchor="start" class="tx">P2</text>
+<text x="169.50" y="106.20" font-size="2.0" text-anchor="start" class="tx">ท่อล้นฉุกเฉิน + flap valve</text>
+<text x="213.50" y="106.20" font-size="2.0" text-anchor="start" class="tx">ø100 (4")</text>
+<text x="231.50" y="106.20" font-size="2.0" text-anchor="start" class="tx">inv −0.45</text>
+<text x="247.50" y="106.20" font-size="2.0" text-anchor="start" class="tx">ผนังนอก</text>
+<line x1="158.00" y1="107.60" x2="264.00" y2="107.60" class="dm"/>
+<text x="159.50" y="110.80" font-size="2.0" text-anchor="start" class="tx">P3</text>
+<text x="169.50" y="110.80" font-size="2.0" text-anchor="start" class="tx">ท่อเติมน้ำ + ลูกลอย/โซลินอยด์</text>
+<text x="213.50" y="110.80" font-size="2.0" text-anchor="start" class="tx">ø20 (¾")</text>
+<text x="231.50" y="110.80" font-size="2.0" text-anchor="start" class="tx">−0.28</text>
+<text x="247.50" y="110.80" font-size="2.0" text-anchor="start" class="tx">ผนังนอก</text>
+<line x1="158.00" y1="112.20" x2="264.00" y2="112.20" class="dm"/>
+<text x="159.50" y="115.40" font-size="2.0" text-anchor="start" class="tx">P4</text>
+<text x="169.50" y="115.40" font-size="2.0" text-anchor="start" class="tx">Main drain จากสระ</text>
+<text x="213.50" y="115.40" font-size="2.0" text-anchor="start" class="tx">ø63 (2")</text>
+<text x="231.50" y="115.40" font-size="2.0" text-anchor="start" class="tx">−1.20</text>
+<text x="247.50" y="115.40" font-size="2.0" text-anchor="start" class="tx">ผนังกั้นสระ</text>
+<line x1="158.00" y1="116.80" x2="264.00" y2="116.80" class="dm"/>
+<text x="159.50" y="120.00" font-size="2.0" text-anchor="start" class="tx">P5</text>
+<text x="169.50" y="120.00" font-size="2.0" text-anchor="start" class="tx">Conduit level switch</text>
+<text x="213.50" y="120.00" font-size="2.0" text-anchor="start" class="tx">ø25</text>
+<text x="231.50" y="120.00" font-size="2.0" text-anchor="start" class="tx">−0.28</text>
+<text x="247.50" y="120.00" font-size="2.0" text-anchor="start" class="tx">ผนังนอก</text>
+<line x1="158.00" y1="121.40" x2="264.00" y2="121.40" class="dm"/>
+<line x1="158.00" y1="121.40" x2="264.00" y2="121.40" class="tbl"/>
+<text x="158.00" y="125.40" font-size="2.0" text-anchor="start" class="red">ทุกจุดใช้ Sleeve + Puddle flange ฝังก่อนเทคอนกรีต ห้ามเจาะภายหลัง</text>
+<text x="158.00" y="134.40" font-size="3.0" text-anchor="start" class="tx" font-weight="700">ตรวจปริมาตร SURGE TANK</text>
+<rect x="158.00" y="136.90" width="106.00" height="4.6" class="band"/>
+<text x="159.50" y="140.10" font-size="2.0" text-anchor="start" class="tx" font-weight="700">รายการ</text>
+<text x="211.50" y="140.10" font-size="2.0" text-anchor="start" class="tx" font-weight="700">การคำนวณ</text>
+<text x="243.50" y="140.10" font-size="2.0" text-anchor="start" class="tx" font-weight="700">ปริมาตร (ม³)</text>
+<line x1="158.00" y1="136.90" x2="264.00" y2="136.90" class="tbl"/>
+<line x1="158.00" y1="141.50" x2="264.00" y2="141.50" class="tbl"/>
+<text x="159.50" y="144.70" font-size="2.0" text-anchor="start" class="tx">ปริมาตรรวม (พื้น → EOF)</text>
+<text x="211.50" y="144.70" font-size="2.0" text-anchor="start" class="tx">1.05 × 3.60 × 0.90</text>
+<text x="243.50" y="144.70" font-size="2.0" text-anchor="start" class="tx">3.40</text>
+<line x1="158.00" y1="146.10" x2="264.00" y2="146.10" class="dm"/>
+<text x="159.50" y="149.30" font-size="2.0" text-anchor="start" class="tx">ปริมาตรใช้งาน (LLC → EOF)</text>
+<text x="211.50" y="149.30" font-size="2.0" text-anchor="start" class="tx">1.05 × 3.60 × 0.65</text>
+<text x="243.50" y="149.30" font-size="2.0" text-anchor="start" class="tx">2.46</text>
+<line x1="158.00" y1="150.70" x2="264.00" y2="150.70" class="dm"/>
+<text x="159.50" y="153.90" font-size="2.0" text-anchor="start" class="tx">ความต้องการ: คนลงสระ 6 คน</text>
+<text x="211.50" y="153.90" font-size="2.0" text-anchor="start" class="tx">6 × 0.075</text>
+<text x="243.50" y="153.90" font-size="2.0" text-anchor="start" class="tx">0.45</text>
+<line x1="158.00" y1="155.30" x2="264.00" y2="155.30" class="dm"/>
+<text x="159.50" y="158.50" font-size="2.0" text-anchor="start" class="tx">ความต้องการ: น้ำไหลกลับจากราง/ผิวกระจก</text>
+<text x="211.50" y="158.50" font-size="2.0" text-anchor="start" class="tx">ประมาณ</text>
+<text x="243.50" y="158.50" font-size="2.0" text-anchor="start" class="tx">0.30</text>
+<line x1="158.00" y1="159.90" x2="264.00" y2="159.90" class="dm"/>
+<text x="159.50" y="163.10" font-size="2.0" text-anchor="start" class="tx">ความต้องการ: ฝน 50 มม. บนสระ ~32 ม²</text>
+<text x="211.50" y="163.10" font-size="2.0" text-anchor="start" class="tx">0.05 × 32</text>
+<text x="243.50" y="163.10" font-size="2.0" text-anchor="start" class="tx">1.60</text>
+<line x1="158.00" y1="164.50" x2="264.00" y2="164.50" class="dm"/>
+<text x="159.50" y="167.70" font-size="2.0" text-anchor="start" class="tx">รวมความต้องการ</text>
+<text x="211.50" y="167.70" font-size="2.0" text-anchor="start" class="tx"></text>
+<text x="243.50" y="167.70" font-size="2.0" text-anchor="start" class="tx">2.35 ≤ 2.46 ผ่าน</text>
+<line x1="158.00" y1="169.10" x2="264.00" y2="169.10" class="dm"/>
+<line x1="158.00" y1="169.10" x2="264.00" y2="169.10" class="tbl"/>
+<text x="158.00" y="173.10" font-size="2.0" text-anchor="start" class="red">ถ้าคงพื้นถังที่ −1.10 ตามแบบเดิม: ปริมาตรใช้งานเหลือ ≈1.6 ม³ ไม่พอ ต้องขยายถังแทน</text>
+<text x="272.00" y="20.00" font-size="2.9" text-anchor="start" class="tx" font-weight="700">ข้อเสนอเปลี่ยนจากแบบ REV.12</text>
+<line x1="272.00" y1="21.50" x2="326.00" y2="21.50" class="th"/>
+<text x="272.00" y="27.00" font-size="2.0" text-anchor="start" class="tx">1. ตัดผนังลาดในถังออก</text>
+<text x="272.00" y="29.90" font-size="2.0" text-anchor="start" class="tx">ให้รางกรวดเปิดลงถังโดยตรง</text>
+<text x="272.00" y="32.80" font-size="2.0" text-anchor="start" class="tx">ไม่ต้องเดินท่อจากราง</text>
+<text x="272.00" y="36.70" font-size="2.0" text-anchor="start" class="tx">2. ลดพื้นถังเป็น TOS −1.40 (+บ่อพัก)</text>
+<text x="272.00" y="39.60" font-size="2.0" text-anchor="start" class="tx">ให้ได้ปริมาตรใช้งาน ≥2.4 ม³</text>
+<text x="272.00" y="43.50" font-size="2.0" text-anchor="start" class="tx">3. เพิ่มท่อล้นฉุกเฉิน, level switch</text>
+<text x="272.00" y="46.40" font-size="2.0" text-anchor="start" class="tx">3 ระดับ, ระบบเติมน้ำที่ถัง</text>
+<text x="272.00" y="50.30" font-size="2.0" text-anchor="start" class="tx">4. ท่อ ø2" ในแผ่น 8 ใช้เป็น Main</text>
+<text x="272.00" y="53.20" font-size="2.0" text-anchor="start" class="tx">drain (P4) ยืนยันกับผู้ออกแบบระบบ</text>
+<text x="272.00" y="60.10" font-size="2.9" text-anchor="start" class="red" font-weight="700">ต้องยืนยันก่อนก่อสร้าง</text>
+<line x1="272.00" y1="61.60" x2="326.00" y2="61.60" class="th"/>
+<text x="272.00" y="66.60" font-size="2.0" text-anchor="start" class="tx">□ ความกว้างสระจริง / ความยาวถัง</text>
+<text x="272.00" y="70.30" font-size="2.0" text-anchor="start" class="tx">□ สี่เหลี่ยมกลางสระในแผ่น 52 (เสา</text>
+<text x="272.00" y="73.20" font-size="2.0" text-anchor="start" class="tx">หรือ ตอม่อใต้พื้น)</text>
+<text x="272.00" y="76.90" font-size="2.0" text-anchor="start" class="tx">□ เหล็กเสริมพื้นถังที่ลดระดับ +</text>
+<text x="272.00" y="79.80" font-size="2.0" text-anchor="start" class="tx">แรงยก (น้ำใต้ดินสูง)</text>
+<text x="272.00" y="83.50" font-size="2.0" text-anchor="start" class="tx">□ อัตราไหลปั๊มน้ำล้นต่อเมตรขอบ</text>
+<text x="272.00" y="86.40" font-size="2.0" text-anchor="start" class="tx">(ผู้ออกแบบระบบ)</text>
+<text x="272.00" y="90.10" font-size="2.0" text-anchor="start" class="tx">□ ระดับปั๊มในห้องเครื่อง (flooded</text>
+<text x="272.00" y="93.00" font-size="2.0" text-anchor="start" class="tx">suction / self-priming)</text>
+<text x="272.00" y="100.70" font-size="2.9" text-anchor="start" class="tx" font-weight="700">ลำดับงานและจุดตรวจ (QA)</text>
+<line x1="272.00" y1="102.20" x2="326.00" y2="102.20" class="th"/>
+<text x="272.00" y="107.20" font-size="2.0" text-anchor="start" class="tx">1. ฝัง sleeve, waterstop, ร่องกระจก</text>
+<text x="272.00" y="110.10" font-size="2.0" text-anchor="start" class="tx">ก่อนเท — ถ่ายรูปก่อนเท</text>
+<text x="272.00" y="113.80" font-size="2.0" text-anchor="start" class="tx">2. Ponding test สระ+ถัง 72 ชม.</text>
+<text x="272.00" y="116.70" font-size="2.0" text-anchor="start" class="tx">ระดับน้ำลดไม่เกิน 3 มม.</text>
+<text x="272.00" y="120.40" font-size="2.0" text-anchor="start" class="tx">3. ทากันซึม ต่อเนื่องเข้าร่องกระจก</text>
+<text x="272.00" y="124.10" font-size="2.0" text-anchor="start" class="tx">4. ติด U-channel ปรับระดับเลเซอร์</text>
+<text x="272.00" y="127.00" font-size="2.0" text-anchor="start" class="tx">±1.5 มม. แล้วอัด grout</text>
+<text x="272.00" y="130.70" font-size="2.0" text-anchor="start" class="tx">5. ติดกระจก บนยางรอง จัดระดับขอบบน</text>
+<text x="272.00" y="134.40" font-size="2.0" text-anchor="start" class="tx">6. เปิดปั๊มทดสอบน้ำล้น 24 ชม.</text>
+<text x="272.00" y="137.30" font-size="2.0" text-anchor="start" class="tx">ตรวจแผ่นน้ำต่อเนื่องทั้งแนว</text>
+<text x="272.00" y="141.00" font-size="2.0" text-anchor="start" class="tx">7. ยาแนวซิลิโคน → ติดเหล็กฉาก →</text>
+<text x="272.00" y="143.90" font-size="2.0" text-anchor="start" class="tx">ตะแกรง → โรยกรวด</text>
+<text x="272.00" y="147.60" font-size="2.0" text-anchor="start" class="tx">8. ทดสอบ level switch / ท่อล้น /</text>
+<text x="272.00" y="150.50" font-size="2.0" text-anchor="start" class="tx">ระบบเติมน้ำ</text>
+<rect x="10.00" y="10.00" width="400.00" height="277.00" class="frame"/>
+<rect x="332.00" y="10.00" width="78.00" height="277.00" class="frame"/>
+<rect x="332" y="10" width="78" height="16" class="hdr"/>
+<text x="336.00" y="17.00" font-size="4.2" text-anchor="start" class="hdrt" font-weight="700">SHOP DRAWING</text>
+<text x="336.00" y="22.50" font-size="2.4" text-anchor="start" class="hdrt">ร่างเพื่อตรวจสอบ / FOR REVIEW</text>
+<text x="335.00" y="32.00" font-size="1.9" text-anchor="start" class="mut">โครงการ / PROJECT</text>
+<text x="335.00" y="36.20" font-size="2.4" text-anchor="start" class="tx">บ้านพักอาศัย คสล. 2 ชั้น</text>
+<text x="335.00" y="39.80" font-size="2.4" text-anchor="start" class="tx">จังหวัดนนทบุรี</text>
+<line x1="332.00" y1="42.70" x2="410.00" y2="42.70" class="tbl"/>
+<text x="335.00" y="45.20" font-size="1.9" text-anchor="start" class="mut">อ้างอิงแบบ / REF.</text>
+<text x="335.00" y="49.40" font-size="2.4" text-anchor="start" class="tx">K'PIM.CON – REV.12 (16-11-2026)</text>
+<text x="335.00" y="53.00" font-size="2.4" text-anchor="start" class="tx">แผ่น 8 (ผัง), 42 (รูปตัด), 52 (โครงสร้าง)</text>
+<line x1="332.00" y1="55.90" x2="410.00" y2="55.90" class="tbl"/>
+<text x="335.00" y="58.40" font-size="1.9" text-anchor="start" class="mut">ชื่อแบบ / DRAWING</text>
+<text x="335.00" y="62.60" font-size="2.4" text-anchor="start" class="tx" font-weight="600">SURGE TANK &amp; ขอบกระจกน้ำล้น</text>
+<text x="335.00" y="66.20" font-size="2.4" text-anchor="start" class="tx" font-weight="600">แปลน ตารางระดับ ท่อ และปริมาตร</text>
+<line x1="332.00" y1="69.10" x2="410.00" y2="69.10" class="tbl"/>
+<text x="335.00" y="71.60" font-size="1.9" text-anchor="start" class="mut">มาตราส่วน / SCALE</text>
+<text x="335.00" y="75.80" font-size="2.4" text-anchor="start" class="tx">1:25 (กระดาษ A3)</text>
+<line x1="332.00" y1="78.70" x2="410.00" y2="78.70" class="tbl"/>
+<text x="335.00" y="82.20" font-size="2.0" text-anchor="start" class="tx">ใช้ร่วมกับ SD-01</text>
+<text x="335.00" y="85.40" font-size="2.0" text-anchor="start" class="tx">ตรวจขนาดจริงกับแบบ REV.12</text>
+<text x="335.00" y="88.60" font-size="2.0" text-anchor="start" class="tx">ขนาดเป็น มม. เว้นแต่ระบุ</text>
+<line x1="332.00" y1="93.80" x2="410.00" y2="93.80" class="tbl"/>
+<text x="335.00" y="97.80" font-size="1.9" text-anchor="start" class="mut">แก้ไข / REVISION</text>
+<line x1="332.00" y1="100.80" x2="410.00" y2="100.80" class="tbl"/>
+<text x="334.00" y="104.00" font-size="2.0" text-anchor="start" class="tx" font-weight="600">REV</text>
+<text x="344.00" y="104.00" font-size="2.0" text-anchor="start" class="tx" font-weight="600">วันที่</text>
+<text x="364.00" y="104.00" font-size="2.0" text-anchor="start" class="tx" font-weight="600">รายละเอียด</text>
+<line x1="332.00" y1="105.30" x2="410.00" y2="105.30" class="tbl"/>
+<text x="334.00" y="108.70" font-size="2.0" text-anchor="start" class="tx">A</text>
+<text x="344.00" y="108.70" font-size="2.0" text-anchor="start" class="tx">02-12-2026</text>
+<text x="364.00" y="108.70" font-size="2.0" text-anchor="start" class="tx">ร่างแรก เสนอผู้ออกแบบ</text>
+<line x1="332.00" y1="110.30" x2="410.00" y2="110.30" class="tbl"/>
+<text x="334.00" y="113.70" font-size="2.0" text-anchor="start" class="tx"></text>
+<text x="344.00" y="113.70" font-size="2.0" text-anchor="start" class="tx"></text>
+<text x="364.00" y="113.70" font-size="2.0" text-anchor="start" class="tx"></text>
+<line x1="332.00" y1="115.30" x2="410.00" y2="115.30" class="tbl"/>
+<text x="334.00" y="118.70" font-size="2.0" text-anchor="start" class="tx"></text>
+<text x="344.00" y="118.70" font-size="2.0" text-anchor="start" class="tx"></text>
+<text x="364.00" y="118.70" font-size="2.0" text-anchor="start" class="tx"></text>
+<line x1="332.00" y1="120.30" x2="410.00" y2="120.30" class="tbl"/>
+<line x1="342.00" y1="100.80" x2="342.00" y2="120.30" class="tbl"/>
+<line x1="362.00" y1="100.80" x2="362.00" y2="120.30" class="tbl"/>
+<text x="335.00" y="125.30" font-size="2.0" text-anchor="start" class="mut">จัดทำโดย</text>
+<line x1="335.00" y1="131.30" x2="407.00" y2="131.30" class="dm"/>
+<text x="407.00" y="134.30" font-size="1.7" text-anchor="end" class="mut">วันที่ ......../......../........</text>
+<text x="335.00" y="138.30" font-size="2.0" text-anchor="start" class="mut">ตรวจโดย (ผู้รับเหมา)</text>
+<line x1="335.00" y1="144.30" x2="407.00" y2="144.30" class="dm"/>
+<text x="407.00" y="147.30" font-size="1.7" text-anchor="end" class="mut">วันที่ ......../......../........</text>
+<text x="335.00" y="151.30" font-size="2.0" text-anchor="start" class="mut">อนุมัติ (สถาปนิก)</text>
+<line x1="335.00" y1="157.30" x2="407.00" y2="157.30" class="dm"/>
+<text x="407.00" y="160.30" font-size="1.7" text-anchor="end" class="mut">วันที่ ......../......../........</text>
+<text x="335.00" y="164.30" font-size="2.0" text-anchor="start" class="mut">อนุมัติ (วิศวกรโครงสร้าง)</text>
+<line x1="335.00" y1="170.30" x2="407.00" y2="170.30" class="dm"/>
+<text x="407.00" y="173.30" font-size="1.7" text-anchor="end" class="mut">วันที่ ......../......../........</text>
+<text x="335.00" y="177.30" font-size="2.0" text-anchor="start" class="mut">อนุมัติ (วิศวกรงานระบบ)</text>
+<line x1="335.00" y1="183.30" x2="407.00" y2="183.30" class="dm"/>
+<text x="407.00" y="186.30" font-size="1.7" text-anchor="end" class="mut">วันที่ ......../......../........</text>
+<rect x="336" y="190.3" width="70" height="13" rx="1.5" class="stamp"/>
+<text x="371.00" y="195.80" font-size="3.4" text-anchor="middle" class="red" font-weight="700">ห้ามใช้ก่อสร้าง</text>
+<text x="371.00" y="200.30" font-size="2.2" text-anchor="middle" class="red">จนกว่าผู้ออกแบบจะลงนามอนุมัติ</text>
+<line x1="332.00" y1="263.00" x2="410.00" y2="263.00" class="tbl"/>
+<text x="335.00" y="268.00" font-size="1.9" text-anchor="start" class="mut">แผ่นที่ / SHEET</text>
+<text x="406.00" y="282.00" font-size="9" text-anchor="end" class="tx" font-weight="700">SD-02</text>
+<text x="335.00" y="282.00" font-size="2.0" text-anchor="start" class="mut">ชุดละ 2 แผ่น (SD-01, SD-02)</text>
+</svg>
